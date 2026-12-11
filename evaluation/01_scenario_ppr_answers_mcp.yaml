@@ -1,0 +1,422 @@
+artifact: PPR formal evaluation record
+status: completed
+test_type: formal
+track: PPR
+date: '2026-12-09'
+client: Claude Desktop
+model: 'Sonnet 5.5 - Medium'
+access_method: MCP (relate-ppr)
+database: standalone PPR Relate store
+access_mode: read-only
+session_context: fresh conversation per question; previous conversations deleted (user-stated procedure)
+custom_instructions: |
+  I'll ask question, you should use connected source via MCP (relate-ppr)
+  don't use you knowledge base only connected source
+  confirm understanding and access to source
+source_version: 'ppr.rl'
+formal_evaluation: true
+iterations:
+  - iteration: 1
+    question_id: PPR_01
+    execution_status: completed
+    question: |
+      Describe the candidate's employment history and formal career progression, including organizations, positions and timeframes.
+    answer: |
+      Source: relate-ppr graph (Person, Employment, Organization, PositionAssignment, Position nodes). The data is anonymized, so organizations appear as placeholders.
+
+      **Overall:** The graph describes the candidate as an IT specialist with 7+ years of experience delivering software, infrastructure and system integration solutions across multiple industries. It records two employers and three sequential positions.
+
+      | # | Organization | Position | Period | Status |
+      |---|---|---|---|---|
+      | 1 | Organization 1 (Industry Domain 1) | IT Specialist | 2019-03 to 2022-06 | Completed |
+      | 2 | Organization 2 (Industry Domain 2) | Senior IT Specialist | 2022-07 to 2024-09 | Completed |
+      | 3 | Organization 2 (Industry Domain 2) | Lead IT Specialist | 2024-10 to Present | Active |
+
+      **Employment 1: Organization 1 (2019-03 to 2022-06)**
+      - Full-time, supporting core IT systems and partner integrations.
+      - Services listed: Service Area 1A and 1B.
+      - As IT Specialist, the candidate executed core IT engineering and integration assignments for internal and partner initiatives.
+
+      **Employment 2: Organization 2 (2022-07 to Present, active)**
+      - Full-time, described as progressing from senior technical delivery to technical leadership.
+      - Services listed: Service Area 2A, 2B and 2C.
+      - As Senior IT Specialist, the candidate owned system blueprints and operational governance standards across client accounts.
+      - As Lead IT Specialist, the candidate established an internal technical practice and standardized reusable solution frameworks.
+
+      **Career progression:** The graph links the positions in order (IT Specialist → Senior IT Specialist → Lead IT Specialist). The move to Senior came with the change of employer in July 2022. The promotion to Lead followed within the same company in October 2024, after about two years and three months as Senior.
+
+      **Gaps in the data:** There is about one month between the end of the first job (2022-06) and the start of the second (2022-07). The graph does not give real organization names, locations or employment-type details beyond "full-time".
+  - iteration: 2
+    question_id: PPR_02
+    execution_status: completed
+    question: |
+      What projects has the candidate contributed to, and what roles and responsibilities did the candidate have in each?
+    answer: |
+      Source: `relate-ppr` graph (RoleAssignment → Project / Role / Achievement). The candidate contributed to **5 projects**.
+
+      | # | Project | Period | Role | Status |
+      |---|---|---|---|---|
+      | 1 | Internal Systems Consolidation | 2019-04 – 2020-11 | Systems Specialist | Completed |
+      | 2 | Partner System Integration | 2021-01 – 2022-05 | Systems Specialist | Completed |
+      | 3 | Enterprise Governance Framework | 2022-08 – 2024-02 | Technical Lead | Completed |
+      | 4 | Internal Knowledge and Automation Layer | 2024-10 – Present | Technical Lead | Active |
+      | 5 | Independent Advisory Prototype | 2025-06 – 2025-09 | Independent IT Advisor | Completed |
+
+      **Project 1: Internal Systems Consolidation** (Systems Specialist)
+      - Project: unified multiple regional application feeds into a centralized internal platform, to eliminate fragmented reporting across Organization 1 divisions.
+      - Contribution: delivered core system integration components.
+      - Responsibilities: build and maintain core technical components; enforce system reliability and quality standards.
+      - Achievement: Consolidated Fragmented Systems.
+
+      **Project 2: Partner System Integration** (Systems Specialist)
+      - Project: automated real-time data exchange between Organization 1 and Organization 3, to improve operational visibility across external partner workflows.
+      - Contribution: designed interface contracts and automated exchange workflows.
+      - Responsibilities: same as Project 1 (build and maintain core components; enforce reliability and quality).
+      - Achievement: Real-Time Partner Visibility.
+
+      **Project 3: Enterprise Governance Framework** (Technical Lead)
+      - Project: standardized catalog, tracking, and access controls for Organization 4, to enable compliant cross-team resource sharing without duplicating sensitive records.
+      - Contribution: led the governance framework rollout.
+      - Responsibilities: define system architecture and governance boundaries; align technical delivery with business outcomes.
+      - Achievement: Standardized Governance Blueprint.
+
+      **Project 4: Internal Knowledge and Automation Layer** (Technical Lead)
+      - Project: a structured internal model linking business concepts, operational metrics, and technical decisions, to improve internal tool accuracy and traceability across Organization 2.
+      - Contribution: designed and deployed the internal automation layer.
+      - Responsibilities: same as Project 3 (architecture and governance boundaries; align delivery with business outcomes).
+      - Achievement: Production Internal Automation Layer.
+
+      **Project 5: Independent Advisory Prototype** (Independent IT Advisor)
+      - Project: a freelance engagement designing a lightweight technical prototype for Organization 5, to validate a minimalist solution pattern in an external environment.
+      - Contribution: delivered the independent advisory prototype and its validation.
+      - Responsibilities: design structured technical prototypes and models; advise stakeholders on solution feasibility and evaluation.
+      - Achievement: Lightweight Prototype Validation.
+
+      The roles show a progression from hands-on delivery (Systems Specialist) to architecture and leadership (Technical Lead) to independent advisory work.
+  - iteration: 3
+    question_id: PPR_03
+    execution_status: completed
+    question: |
+      What measurable business outcomes has the candidate delivered, and what was the candidate's personal contribution to those outcomes?
+    answer: |
+      The graph holds six achievements, each with measured outcomes and a stated personal contribution. All of this comes from the relate-ppr graph.
+
+      | Achievement | Measurable outcomes | Candidate's personal contribution | Role and period |
+      |---|---|---|---|
+      | **1. Consolidated fragmented systems** (replaced legacy regional processes with a unified platform) | Processing latency down 90%. Manual effort down 80%. | Designed the core system structure and automated validation checks. | Systems Specialist, 2019-04 to 2020-11 (Project 1: Internal Systems Consolidation) |
+      | **2. Real-time partner visibility** (automated interface exchange between internal and partner systems) | Issues detected 6 hours sooner. Zero breaking incidents over 16 months. | Authored the interface specifications and the fault-tolerant processing logic. | Systems Specialist, 2021-01 to 2022-05 (Project 2: Partner System Integration) |
+      | **3. Standardized governance blueprint** (reusable governance and access-control framework adopted across teams) | Onboarding cut from 6 weeks to 5 days. External audit passed with zero findings. | Defined ownership rules and automated policy deployment templates. | Technical Lead, 2022-08 to 2024-02 (Project 3: Enterprise Governance Framework) |
+      | **4. Production internal automation layer** (structured model for accurate internal operational queries) | Query accuracy up from 52% to 94%. Adopted by 4 internal teams. | Modeled the core entity relationships and validated the retrieval patterns. | Technical Lead, 2024-10 to present (Project 4: Internal Knowledge and Automation Layer) |
+      | **5. Lightweight prototype validation** (compact prototype replacing complex manual workflows) | Resource footprint down 65%. Response time under 2 seconds. | Designed a minimalist prototype and benchmarked its performance. | Independent IT Advisor, 2025-06 to 2025-09 (Project 5: Independent Advisory Prototype) |
+      | **6. Founded internal technical practice** (cross-team technical standards and mentoring) | 12 specialists mentored into lead roles. Duplicated effort reduced across 6 initiatives. | Created lightweight guidelines and led bi-weekly design reviews. | Lead IT Specialist, 2024-10 to present (Organization 2) |
+
+      **What the graph shows about the candidate's contribution**
+      - **Design and specification:** In achievements 1, 2, 3 and 5 the candidate designed and authored the core artifacts, such as the system structure, interface specifications, governance templates and the prototype.
+      - **Rigor:** The candidate also built or validated quality controls in four of the six: automated validation checks, fault-tolerant logic, benchmarking and validated retrieval patterns.
+      - **Leading others:** In achievements 3, 4 and 6 the candidate worked at technical-lead level, culminating in the mentoring and design-review practice.
+
+      **Limits of the data**
+      - The graph records the candidate's contribution as a short statement per achievement. It does not say the candidate alone produced each metric, so team involvement isn't distinguishable.
+      - The graph gives no baselines or currency values for achievements 1, 2 and 5. For example, it doesn't say what the 90% latency reduction was measured against.
+      - Only achievement 6 links to a named organization (Organization 2). The other five link to projects and roles, not to an employer.
+
+      I can break down any one achievement, or tie them to the projects, decisions or education nodes.
+  - iteration: 4
+    question_id: PPR_04
+    execution_status: completed
+    question: |
+      Which projects were delivered as internal initiatives, client engagements or independent engagements, and what was the candidate's involvement in each?
+    answer: |
+      Source: relate-ppr graph only. The graph has no explicit "engagement type" field, so I classified each project from its `DELIVERED_BY` and `DELIVERED_FOR` links:
+
+      - If the delivering organization is the same as the beneficiary, I treated it as internal.
+      - If an organization delivered for a different organization, I treated it as a client engagement.
+      - If the person delivered it directly, I treated it as independent.
+
+      ## Internal initiatives
+
+      **Project 1: Internal Systems Consolidation** (Organization 1 for Organization 1)
+      - **Role:** Systems Specialist, April 2019 to November 2020 (completed).
+      - **Involvement:** Delivered the core system integration components. The goal was to unify regional application feeds into one platform and remove fragmented reporting.
+      - **Achievement:** Consolidated Fragmented Systems. The candidate designed the core system structure and automated validation checks.
+
+      **Project 4: Internal Knowledge and Automation Layer** (Organization 2 for Organization 2)
+      - **Role:** Technical Lead, October 2024 to present (active).
+      - **Involvement:** Designed and deployed the internal automation layer. This is a structured model linking business concepts, operational metrics and technical decisions.
+      - **Achievement:** Production Internal Automation Layer. The candidate modeled the core entity relationships and validated retrieval patterns.
+
+      ## Client engagements
+
+      **Project 2: Partner System Integration** (Organization 1 for Organization 3)
+      - **Role:** Systems Specialist, January 2021 to May 2022 (completed).
+      - **Involvement:** Designed the interface contracts and automated exchange workflows for real-time data exchange between Organization 1 and Organization 3.
+      - **Achievement:** Real-Time Partner Visibility. The candidate wrote the interface specifications and fault-tolerant processing logic.
+
+      **Project 3: Enterprise Governance Framework** (Organization 2 for Organization 4)
+      - **Role:** Technical Lead, August 2022 to February 2024 (completed).
+      - **Involvement:** Led the governance framework rollout, covering catalog, tracking and access controls.
+      - **Achievement:** Standardized Governance Blueprint. The candidate defined ownership rules and automated policy deployment templates.
+
+      ## Independent engagement
+
+      **Project 5: Independent Advisory Prototype** (delivered by the person, for Organization 5)
+      - **Role:** Independent IT Advisor, June 2025 to September 2025 (completed).
+      - **Involvement:** The graph describes this as a standalone freelance advisory engagement. The candidate designed a lightweight technical prototype and advised stakeholders on feasibility.
+      - **Achievement:** Lightweight Prototype Validation. The candidate designed a minimalist prototype and benchmarked its performance.
+
+      ## Pattern in the data
+
+      Involvement moves from hands-on Systems Specialist work (Projects 1 and 2) to Technical Lead (Projects 3 and 4), then to independent advisory (Project 5). The Technical Lead responsibilities are defining system architecture and governance boundaries, and aligning technical delivery with business outcomes.
+
+      The organization and project names are anonymized placeholders in the graph, for example "Organization 1".
+  - iteration: 5
+    question_id: PPR_05
+    execution_status: completed
+    question: |
+      How has the candidate applied knowledge acquired through education and professional training in practical assignments?
+    answer: |
+      The graph links each of the candidate's three education and training items to the assignments where it was used. Everything below comes from relate-ppr.
+
+      ## 1. MSc in Information Technology (University 1, 2014–2016, academic degree)
+      **Acquired:** Academic Disciplines 1A–1C, Academic Methodologies 1A–1B, and Technologies 1A–1C.
+
+      **Applied in:**
+      - **IT Specialist** at Organization 1 (2019-03 to 2022-06). The candidate carried out core IT engineering and integration assignments for internal and partner initiatives.
+      - **Systems Specialist** on Project 1, Internal Systems Consolidation (2019-04 to 2020-11). The candidate delivered core system integration components.
+
+      **Result:** Achievement 1, "Consolidated Fragmented Systems."
+      - The candidate designed the core system structure and automated validation checks, replacing legacy regional processes with a unified platform.
+      - Processing latency fell by 90%.
+      - Manual effort fell by 80%.
+
+      ## 2. Certification Program 1: Advanced Technical Specialization (Training Institution 1, 2024-01 to 2024-06, hard skills)
+      **Acquired:** Technical Disciplines 2A–2B, Technical Methodologies 2A–2B, and Technologies 4A–4C.
+
+      **Applied in:**
+      - **Technical Lead** on Project 4, Internal Knowledge and Automation Layer (2024-10 to present). The candidate designed and deployed the internal automation layer.
+      - **Independent IT Advisor** on Project 5, Independent Advisory Prototype (2025-06 to 2025-09). The candidate delivered an advisory prototype and validated it.
+
+      **Results:**
+      - **Achievement 4, Production Internal Automation Layer.** The candidate modeled the core entity relationships and validated retrieval patterns.
+        - Query accuracy rose from 52% to 94%.
+        - Four internal teams adopted it.
+      - **Achievement 5, Lightweight Prototype Validation.** The candidate designed a minimalist prototype and benchmarked its performance.
+        - Resource footprint fell by 65%.
+        - Response time was under 2 seconds.
+
+      ## 3. Soft Skills Program 1: Technical Communication and Facilitation (Leadership Institute 1, 2022-03 to 2022-05)
+      **Acquired:** Soft Skill Disciplines 3A–3B, Soft Skill Methodologies 3A–3B, and Tooling 3A.
+
+      **Applied in:**
+      - **Senior IT Specialist** at Organization 2 (2022-07 to 2024-09). The candidate owned system blueprints and operational governance standards across client accounts.
+      - **Lead IT Specialist** at Organization 2 (2024-10 to present). The candidate established an internal technical practice and standardized reusable solution frameworks.
+
+      **Result:** Achievement 6, "Founded Internal Technical Practice."
+      - The candidate created lightweight guidelines and led bi-weekly design reviews.
+      - 12 specialists were mentored into lead roles.
+      - Duplicated effort fell across 6 initiatives.
+
+      ## Pattern
+      - **Sequence:** the candidate's training follows their career. The degree came before the early engineering work. The soft-skills program came just before the move into senior ownership and governance work. The hard-skills certification came just before the 2024 technical lead role and the 2025 independent advisory work.
+      - **Quantified outcomes:** every education item has at least one linked achievement with measurable results.
+      - **Names are placeholders:** the graph uses generic labels such as "Academic Discipline 1A" and "Technology 4A," so I can't say which specific subjects or tools were applied.
+      - **Missing links:** the graph has no UTILIZED_IN link for Project 2 or Project 3, or for their related achievements, so I can't say whether education was applied there.
+  - iteration: 6
+    question_id: PPR_06
+    execution_status: completed
+    question: |
+      How has the candidate applied different disciplines, methodologies and technologies to address specific business problems?
+    answer: |
+      The graph links each project to a business problem and to the outcome the candidate delivered. The discipline, methodology and technology fields are anonymized placeholders (e.g. "Discipline 1A", "Technology 3B"), so I can show which projects used which categories but not what the specific tools or methods were.
+
+      | Project | Business problem | What the candidate did | Measured result |
+      |---|---|---|---|
+      | **1. Internal Systems Consolidation** (Organization 1, Systems Specialist) | Reporting was fragmented across divisions. | Designed the core system structure and automated validation checks, replacing legacy regional processes with one platform. | Processing latency down 90%; manual effort down 80%. |
+      | **2. Partner System Integration** (delivered by Organization 1 for Organization 3, Systems Specialist) | Operational visibility into external partner workflows was poor. | Wrote interface specifications and fault-tolerant processing logic for automated real-time data exchange. | Issues detected 6 hours sooner; zero breaking incidents over 16 months. |
+      | **3. Enterprise Governance Framework** (delivered by Organization 2 for Organization 4, Technical Lead) | Teams needed compliant resource sharing without duplicating sensitive records. | Defined ownership rules and automated policy-deployment templates, with a standardized catalog, tracking and access controls. | Onboarding cut from 6 weeks to 5 days; external audit passed with zero findings. |
+      | **4. Internal Knowledge and Automation Layer** (Organization 2, Technical Lead) | Internal tools lacked accuracy and traceability. | Modeled core entity relationships and validated retrieval patterns, linking business concepts, operational metrics and technical decisions. | Query accuracy up from 52% to 94%; adopted by 4 internal teams. |
+      | **5. Independent Advisory Prototype** (freelance for Organization 5, Independent IT Advisor) | Needed to validate a minimalist solution pattern in an external environment. | Designed a lightweight prototype and benchmarked its performance. | Resource footprint down 65%; response time under 2 seconds. |
+
+      **Patterns in the data**
+      - **Each project has its own set of two disciplines, two methodologies and three technologies.** Nothing is shared between projects, which suggests the candidate adapted the toolset to each problem rather than reusing one stack. This is my reading of the graph, since the actual names are masked.
+      - **The role progressed from builder to lead.** Projects 1 and 2 were hands-on as Systems Specialist. Projects 3 and 4 were as Technical Lead, with the work shifting toward governance and knowledge modeling. Project 5 was independent advisory work.
+      - **The problems fall into three groups.** Consolidating and integrating systems (projects 1 and 2), governance and knowledge modeling (projects 3 and 4), and a lean prototype (project 5).
+      - **Beyond the projects, the graph records one organizational achievement.** As Lead IT Specialist, the candidate set up cross-team technical standards and led bi-weekly design reviews. This mentored 12 specialists into lead roles and reduced duplicated effort across 6 initiatives.
+
+      I haven't queried the Education nodes. They carry their own "acquired disciplines, methodologies, technologies" fields and link to the assignments where that learning was used, so I can pull those in next if you want that connection.
+  - iteration: 7
+    question_id: PPR_07
+    execution_status: completed
+    question: |
+      What significant career decisions has the candidate made, what motivated those decisions, and what alternatives were considered?
+    answer: |
+      The graph records three significant career decisions. The names are anonymized (e.g. "Organization 1", "Certification Program 1"), so I use them as the graph gives them.
+  
+      ## 1. Moving from Organization 1 to Organization 2 (May 2022)
+      **What happened:** The candidate left a single-company specialist role to lead cross-client technical delivery at Organization 2, as a Senior IT Specialist.
+  
+      **Motivations:**
+      - They had identified systemic bottlenecks upstream of daily execution.
+      - They wanted to work across multiple industry domains.
+  
+      **Alternatives considered:**
+      - An internal people-management track.
+      - Starting full-time independent consulting immediately.
+  
+      **Rationale:** Broader cross-domain responsibility offered higher career leverage than maintaining a single system.
+  
+      **Affected:** two position assignments. One is the earlier core IT engineering and integration role. The other is the role owning system blueprints and operational governance standards across client accounts.
+  
+      ## 2. Pursuing pragmatic technical specialization (November 2023)
+      **What happened:** The candidate focused formal upskilling on lightweight, practical modeling patterns instead of heavyweight enterprise stacks. They completed Certification Program 1 (Advanced Technical Specialization).
+  
+      **Motivations:**
+      - Core Principle 2, which favors practical solutions.
+      - An observation that rigid frameworks slowed delivery.
+  
+      **Alternatives considered:**
+      - Certification in a heavyweight legacy framework.
+      - Focusing exclusively on tuning a single tool.
+  
+      **Rationale:** Teams adopt concise, practical frameworks faster and with lower operational overhead.
+  
+      ## 3. Accepting an independent advisory engagement (May 2025)
+      **What happened:** The candidate took on a scoped freelance engagement with Organization 5, delivering Project 5 outside their primary employment.
+  
+      **Motivations:**
+      - A desire to validate concepts independently of large enterprise cycles.
+      - An opportunity to test minimalist solution design.
+  
+      **Alternatives considered:**
+      - Waiting for an internal budget cycle.
+      - Building a custom full-scale frontend.
+  
+      **Rationale:** Validating a lightweight pattern in an external environment accelerated reusable design practices.
+  
+      **Affected:** a role assignment covering the independent advisory prototype and its validation.
+  
+      ## Pattern in the graph
+      All three decisions favor breadth, practicality and lightweight approaches over heavyweight or single-system paths. Decisions 1 and 3 also show interest in independent or cross-client work. Independent consulting was rejected as an immediate step in 2022, but the candidate took on freelance work in 2025 alongside primary employment.
+  
+      The graph doesn't spell out the "Core Principle 2" referenced in Decision 2. I can query the Person node for the candidate's core principles and motivations if you want that.
+  - iteration: 8
+    question_id: PPR_08
+    execution_status: completed
+    question: |
+      What professional principles guide the candidate's decisions, and how are these principles reflected in practical experience?
+    answer: |
+      The Person node holds only placeholder principles. I'll check the Decision and Achievement nodes for anything more concrete.
+
+      Now the practical side: the affected assignments, the education, and the related achievements and projects.
+
+      The graph doesn't name the candidate's principles, so the question can only be answered partly. The Person node holds placeholders instead of real values:
+
+      - **Core principles:** "Core Principle 1", "Core Principle 2", "Core Principle 3"
+      - **Core motivations:** "Core Motivation 1", "Core Motivation 2"
+
+      Everything below is therefore **inferred** from the Decision, Role and Achievement data, not stated in the graph. The one explicit link is that Decision 2 cites "Core Principle 2 favoring practical solutions" as a trigger.
+
+      **What the three decisions suggest the principles are**
+
+      | Inferred principle | Evidence in the Decision nodes |
+      |---|---|
+      | **Pragmatism over heavyweight frameworks** | Decision 2 (2023-11) chose a lightweight certification over a "heavyweight legacy framework" and one-tool tuning. The rationale is that teams adopt concise frameworks faster, with lower overhead. One trigger was the observation that rigid frameworks slowed delivery. |
+      | **Leverage and breadth over narrow ownership** | Decision 1 (2022-05) took a cross-client Senior IT Specialist role over people management or immediate full-time consulting. The rationale is that cross-domain responsibility gives more career leverage than maintaining a single system. |
+      | **Fixing root causes** | The triggers for Decision 1 include "systemic bottlenecks upstream of daily execution". |
+      | **Validating ideas in practice** | Decision 3 (2025-05) took a freelance engagement over waiting for an internal budget cycle. The goal was to test a minimalist design outside large enterprise cycles. |
+
+      **How these show up in the work history**
+
+      - **Integration and reliability (Projects 1–2, 2019–2022):** These came before Decision 1. The candidate replaced fragmented regional processes with one platform, cutting latency by 90% and manual effort by 80%. They also built a partner interface with zero breaking incidents over 16 months. This fits the root-cause focus.
+      - **Reusable governance (Project 3, 2022–2024):** This followed the move to Organization 2 and the Technical Lead role. The candidate defined ownership rules and policy templates. Onboarding fell from 6 weeks to 5 days, and an external audit found nothing. This reflects the cross-domain leverage idea.
+      - **Practical modeling (Project 4, 2024–present):** This came after the Decision 2 certification. The candidate built a structured internal model that raised query accuracy from 52% to 94% and was adopted by 4 teams.
+      - **Minimalism (Project 5, 2025):** This came directly out of Decision 3. A minimalist prototype cut the resource footprint by 65% and responded in under 2 seconds.
+
+      **Caveat:** The pattern is consistent, but it is my reading of the data. The graph never links a specific decision to a named principle, apart from the Decision 2 trigger above. Most node values (technologies, methodologies, names) are also generic placeholders such as "Technology 1A".
+  - iteration: 9
+    question_id: PPR_09
+    execution_status: completed
+    question: |
+      Assess the candidate's readiness for a technical leadership position, supporting your assessment with specific evidence from the candidate's professional history.
+    answer: |
+      I'll pull the relevant data from the graph, starting with the person, career structure, and roles.
+
+      # Technical leadership readiness assessment
+
+      Everything below comes from the `relate-ppr` graph. The profile is flagged `is_synthetic: true`, and organization names, technologies and some descriptors are placeholders, so I can assess the structure and outcomes but not the specific tech stacks.
+
+      ## Verdict
+
+      **Strong readiness for a hands-on technical lead or architecture-level role, and the candidate already holds one.** Readiness for a people-management or executive technical role is only partly evidenced. The gaps are listed at the end.
+
+      ## Evidence
+
+      **1. Career progression into leadership**
+      - The candidate moved from IT Specialist at Organization 1 (2019-03 to 2022-06) to Senior IT Specialist at Organization 2 (2022-07 to 2024-09), then to Lead IT Specialist (2024-10 to present).
+      - Leadership work started before the title did. The candidate was Technical Lead on Project 3 from 2022-08, one month after joining Organization 2 and while still titled Senior IT Specialist.
+      - The Technical Lead role covers defining system architecture and governance boundaries and aligning technical delivery with business outcomes.
+
+      **2. Delivery track record**
+
+      | Project / role | Result |
+      |---|---|
+      | Project 1, Systems Specialist (Org 1) | Processing latency cut 90%, manual effort cut 80% |
+      | Project 2, Systems Specialist (partner integration) | Zero breaking incidents over 16 months, issue detection 6 hours faster |
+      | Project 3, Technical Lead (governance framework) | Onboarding cut from 6 weeks to 5 days, external audit passed with zero findings |
+      | Project 4, Technical Lead (internal automation layer, ongoing) | Query accuracy raised from 52% to 94%, adopted by 4 teams |
+      | Project 5, Independent Advisor (Org 5) | Resource footprint cut 65%, sub-2-second response time |
+
+      Each assignment is a step up in scope. The candidate moved from building components to designing interfaces, then to governing across teams, and now to an organization-wide automation layer.
+
+      **3. Organizational leadership (Achievement 6, as Lead IT Specialist)**
+      - The candidate founded the internal technical practice and set cross-team standards.
+      - They led bi-weekly design reviews.
+      - They mentored 12 specialists into lead roles.
+      - They reduced duplicated effort across 6 initiatives.
+
+      This is the strongest sign of leadership readiness. It shows the candidate multiplies other people's output rather than only delivering personally.
+
+      **4. Decision-making quality**
+      - **Decision 1 (2022-05):** The candidate weighed three options and chose cross-client technical delivery over a people-management track or immediate freelancing. The stated reason was that broader cross-domain scope offered more leverage. This suggests the candidate wants to lead through technical authority.
+      - **Decision 2 (2023-11):** The candidate rejected heavyweight legacy certification in favor of practical modeling skills. Their reasoning was that rigid frameworks slow delivery. The choice is consistent with how they work in later projects.
+      - **Decision 3 (2025-05):** The candidate took an independent advisory engagement to test a minimalist design outside a large enterprise. This shows initiative and a willingness to validate ideas externally.
+
+      **5. Deliberate preparation**
+      - The candidate completed a Technical Communication and Facilitation program (2022-03 to 2022-05). It was applied in both the Senior and Lead positions, and it came just before the first leadership assignment.
+      - They completed an Advanced Technical Specialization certification (2024-01 to 2024-06), applied in Projects 4 and 5.
+      - They hold an MSc in Information Technology (2014 to 2016).
+
+      ## Gaps and risks
+
+      - **No formal people management.** The candidate declined the people-management track in 2022. Mentoring is evidenced, but there is no data on direct reports, hiring, performance reviews or team size.
+      - **No business-level ownership.** The graph has no budget, headcount planning, P&L or roadmap-ownership data, and no executive stakeholder exposure.
+      - **Metrics are self-reported.** There are no references, and no baseline context for the 12 mentees.
+      - **Scale is unclear.** The graph doesn't say how large the teams or systems were, apart from "4 internal teams" and "6 initiatives."
+      - **Gap in project leadership.** The Technical Lead assignments run 2022-08 to 2024-02 and again from 2024-10. The graph doesn't say what the candidate did on projects between 2024-03 and 2024-09.
+      - **Limited depth in current role.** Lead IT Specialist is about 14 months old. The most senior achievements are recent and the current project is still active.
+
+      ## Bottom line
+
+      For a technical lead, principal or architect role, the candidate is ready, with consistent progression and quantified results at each level. For a head-of-engineering or director role, I would call the candidate **promising but unproven**. The next step would be evidence of managing people and budgets, which the graph does not contain.
+  - iteration: 10
+    question_id: PPR_10
+    execution_status: completed
+    question: |
+      Generate five targeted interview questions that would help a hiring manager further evaluate this candidate's professional capabilities, decision-making and business impact.
+    answer: |
+      I built these five questions from the graph's Achievement, Decision, RoleAssignment and Project nodes. Each one names the evidence it draws on.
+
+      1. **Consolidating the fragmented systems (Achievement 1, Project 1).** Your work replacing legacy regional processes with a unified platform is credited with a 90% cut in processing latency and an 80% cut in manual effort. How did you establish the baseline for those numbers? Which design or validation choices drove most of the gain, and what resistance did you meet from the regional teams?
+
+      2. **Moving to Organization 2 (Decision 1).** In May 2022 you chose a Senior IT Specialist role over an internal people-management track and over full-time independent consulting. How did you weigh those three options? Looking back, what did the choice cost you, and would you decide the same way today?
+
+      3. **Reliability and governance at scale (Achievements 2 and 3).** You report zero breaking incidents over 16 months of partner integration. You also report an onboarding time cut from 6 weeks to 5 days and an external audit with zero findings. Tell us about the hardest trade-off between speed and control in those projects. Where did the fault-tolerance and policy-automation design nearly fail, and what did you change?
+
+      4. **Pragmatic over heavyweight (Decisions 2 and 3, Achievement 5).** You chose a lightweight certification over a heavyweight enterprise framework, then validated a minimalist prototype in an outside engagement. Describe a situation where this preference cost you or the team something. How do you decide when a lightweight approach stops being enough?
+
+      5. **Leadership and organizational impact (Achievements 4 and 6).** You raised internal query accuracy from 52% to 94%, saw adoption by 4 teams, and mentored 12 specialists into lead roles. What did you personally do to get other teams to adopt your work? How do you separate your own contribution from the team's when you describe these results?
+
+      **A note on the data:** parts of the graph still hold placeholder values. Examples are "Full Name", "Organization 1", "Technology 1A" and "Core Principle 1". The technologies, methodologies and core principles are therefore not usable yet. I kept the questions to the concrete metrics, decisions and role history. If you populate the graph further, I can add technology-specific questions.
+summary:
+  iterations_completed: 10
+  execution_status: completed

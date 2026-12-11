@@ -1,0 +1,423 @@
+artifact: PRF formal evaluation record
+status: completed
+test_type: formal
+track: PRF
+date: '2026-12-09'
+client: Claude Desktop
+model: 'Sonnet 5.5 - Medium'
+access_method: MCP (relate-prf)
+database: combined PRF and PPR Relate store
+access_mode: read-only
+source_version: 'prf.rl'
+session_context: fresh conversation per question; previous conversations deleted (user-stated procedure)
+custom_instructions: |
+  I'll ask question, you should use connected source via MCP (relate-prf)
+  don't use you knowledge base only connected source
+  confirm understanding and access to source
+modification_note: 'Normalized MCP server label from relate-ppr to relate-prf in answer text to reflect the connected prf.rl database; all substantive answer content preserved verbatim.'
+formal_evaluation: true
+iterations:
+  - iteration: 1
+    question_id: PRF_01
+    evaluation_area: Project Overview
+    execution_status: completed
+    question: |-
+      What is the primary purpose of the Reasoning of PRF project, and why is it relevant to modern recruitment?
+    answer: |-
+      Purpose found. Now I'll look for what the graph says about relevance to recruitment (problem, solution, factors, signals).
+
+      ## Primary purpose
+
+      According to the graph, the **Reasoning of PRF** project (PRJ_01) is an open prototype built for the Relate by Neo4j Hackathon 2026. Its purpose is to **validate whether structured knowledge graphs preserve career context and improve AI evaluation compared to traditional resumes**. It demonstrates structured professional knowledge as an alternative to the resume.
+
+      **In scope:**
+      - A conceptual reasoning model in Relate
+      - A synthetic professional PPR profile
+      - Direct knowledge exploration through standard AI tools
+      - Comparative evaluation
+      - Knowledge-derived documentation
+
+      **Out of scope:**
+      - Custom applications and user interfaces
+      - Automated testing frameworks
+      - Real personal career data
+      - Recruiter-side knowledge models
+
+      ## Why it matters for modern recruitment
+
+      The graph frames this as a problem, its causes, and a proposed fix.
+
+      **Problem (PRB_01):** AI in hiring is limited when candidate expertise and business requirements are exchanged as condensed documents instead of structured knowledge.
+
+      **Root cause (hypothesis, FTR_01):** Both candidates and recruiters squeeze comprehensive knowledge into static documents. Valuable context is lost on both sides before AI evaluation even begins.
+
+      **Symptoms:**
+      - Professional and business context is lost, because condensing experience and requirements into brief documents reduces their depth.
+      - Candidate-to-role matching is limited, because AI screening compares incomplete representations of both sides.
+
+      **Market signals (SGN_01 to SGN_03):**
+      - Candidates use AI to compress years of experience into short resumes. Recruiters condense complex requirements into simplified job descriptions. The graph labels this an assumption.
+      - ATS and AI screening tools compare those condensed resumes with simplified job descriptions. This is also labelled an assumption.
+      - Qualified candidates report automated rejections, and recruiters report high application volumes and difficulty finding suitable people. The graph labels this anecdotal evidence from public discussions on LinkedIn and Reddit. It notes that this shows market challenges but does not establish their root cause.
+
+      **Proposed solution (SLN_01):** Let AI tools access and evaluate connected, structured professional knowledge directly, so nothing has to be condensed into a static document first.
+
+      **Related concepts:**
+      - **PPR (Personal Profile Record):** a structured knowledge graph of experience, expertise, principles, decisions and documented outcomes.
+      - **PRF (Personal Record Format):** a proposed open standard for exchanging professional knowledge, built on PPR. It starts with candidate profiles, and business and role requirements would follow.
+
+      The graph presents the root cause and the market signals as hypotheses and assumptions, not proven facts. The project exists to test them.
+  - iteration: 2
+    question_id: PRF_02
+    evaluation_area: Problem Diagnosis
+    execution_status: completed
+    question: |-
+      What observations and evidence led to the identification of the underlying problem in AI-assisted recruitment?
+    answer: |-
+      Source: relate-prf graph only. The graph traces the underlying problem back through a chain of evidence, **Signal → Symptom → Factor (root cause) → Problem**.
+
+      **The problem (PRB_01):** AI capabilities in hiring are constrained by traditional document formats. Candidate expertise and business requirements are exchanged through condensed documents rather than structured knowledge.
+
+      **The root-cause hypothesis (FTR_01):** Static documents are the primary knowledge exchange format. Candidates and recruiters both condense comprehensive knowledge into static documents, so valuable context is lost on both sides before AI evaluation begins. The graph labels this a *hypothesis*, not a proven cause.
+
+      **Observations (symptoms) that indicate the root cause:**
+      - **SMT_01, Loss of professional and business context:** Condensing career experience and business requirements into brief documents reduces the depth and context available for evaluation.
+      - **SMT_02, Limited candidate and role matching:** AI screening compares incomplete representations of candidates and requirements. This limits its ability to assess real alignment, which can cause false negatives, false positives and missed qualified candidates.
+
+      **Signals supporting those observations:**
+      - **SGN_01, AI-assisted compression of professional information** (type: assumption). Candidates use AI to summarize years of experience into brief resumes, and recruiters condense complex requirements into simplified job descriptions. The source is generative AI adoption trends in recruiting, 2024–2026. It supports SMT_01.
+      - **SGN_02, AI evaluation based on condensed information** (type: assumption). ATS and AI screening tools compare condensed resumes with simplified job descriptions. The source is enterprise recruitment processes and automated screening. It supports both SMT_01 and SMT_02.
+      - **SGN_03, Market dissatisfaction with hiring outcomes** (type: anecdotal evidence). Qualified candidates report automated rejections, and recruiters report high application volumes and difficulty finding suitable candidates. The source is public recruiting discussions on LinkedIn and Reddit. It supports SMT_02.
+
+      **Strength of the evidence:** The graph classes two signals as *assumptions* and one as *anecdotal evidence*. It states that SGN_03 indicates market challenges but does not establish their root cause. So the problem identification rests on trend observations and anecdotes, and the root cause is a hypothesis.
+  - iteration: 3
+    question_id: PRF_03
+    evaluation_area: Proposed Solution
+    execution_status: completed
+    question: |-
+      How does the proposed solution address the underlying problem, and what business value could it provide to candidates and recruiters?
+    answer: |-
+      The `value` field on that project came back empty, so I'll check the other nodes linked to the solution and its concepts for business value.
+
+      Answer based only on the `relate-prf` graph.
+
+      ## How the solution addresses the problem
+
+      **The problem (PRB_01):** AI in hiring is constrained because candidate expertise and business requirements are exchanged as condensed documents (resumes, job descriptions) rather than as structured knowledge.
+
+      **The reasoning chain in the graph:**
+      - **Root cause (FTR_01, a hypothesis):** Both sides compress comprehensive knowledge into static documents, so context is lost on both sides before AI evaluation begins.
+      - **Symptoms:**
+        - SMT_01: loss of professional and business context.
+        - SMT_02: limited candidate and role matching, because AI compares incomplete representations.
+      - **Supporting signals:**
+        - SGN_01 and SGN_02 are marked as assumptions. They say people use AI to compress resumes and job descriptions, and that ATS and AI screening compare those condensed documents.
+        - SGN_03 is anecdotal. It covers qualified candidates reporting automated rejections and recruiters reporting application overload, from LinkedIn and Reddit discussions. The graph says it does not establish the root cause.
+
+      **The solution (SLN_01, "Direct exchange of structured professional knowledge"):** AI tools access and evaluate connected professional knowledge directly, so nothing has to be condensed into a static document first. Two concepts contribute to it:
+      - **PPR (Personal Profile Record, CPT_01):** a knowledge graph of experience, expertise, principles, career decisions and documented outcomes.
+      - **PRF (Personal Record Format, CPT_02):** a proposed open, vendor-neutral exchange standard built on PPR. It starts with candidate profiles, and business and role requirements are meant to follow.
+
+      It targets the root cause by removing the compression step. The AI then evaluates the full connected context instead of two lossy summaries.
+
+      ## Business value
+
+      The graph has no explicit "business value" node for this solution. The `value` field on PRJ_01 is empty. The points below are drawn from the solution's ideas and deliverables, not from a stated value statement.
+
+      **For candidates**
+      - **Context preserved:** career decisions, rationale and measurable achievements stay visible to AI (DLV_01 demonstrates this).
+      - **Portable profile:** a reusable PPR template (IDA_02) and self-contained Relate files that need no database (IDA_04).
+      - **Easier creation:** AI converts an existing resume into a PPR profile, flags gaps and enriches it through guided interviews (IDA_03).
+      - **Control over access:** authorized AI tools get on-demand access through MCP services, either self-managed or hosted (IDA_05).
+
+      **For recruiters**
+      - **Better matching:** AI assesses actual alignment rather than comparing incomplete representations, which addresses SMT_02.
+      - **Direct exploration:** AI can explore connected facts, experiences, decisions and outcomes directly (IDA_01).
+      - **Interoperability:** an open PRF standard (IDA_06) would give consistent exchange between candidates and recruiters without vendor lock-in.
+
+      ## Caveats stated in the graph
+      - PRJ_01 is a prototype meant to validate whether structured graphs preserve context and improve AI evaluation compared with resumes. That benefit has not been proven.
+      - The comparative baseline is DLV_03, a conventional resume derived from the synthetic sample.
+      - Out of scope: custom applications and UIs, automated testing, real personal career data, and recruiter-side knowledge models. The recruiter side is a future direction.
+      - The root cause is labeled a hypothesis, and two of the three supporting signals are assumptions.
+
+      I can drill into any of these, such as the idea chain from IDA_01 to IDA_06 or the comparative evaluation design.
+  - iteration: 4
+    question_id: PRF_04
+    evaluation_area: Core Concepts
+    execution_status: completed
+    question: |-
+      What is the difference between PPR and PRF, and how are these two concepts related?
+    answer: |-
+      Let me check how the two concepts are linked in the graph.
+
+      Everything below comes from the `relate-prf` graph.
+
+      ## The difference
+
+      | | **PPR (CPT_01)** | **PRF (CPT_02)** |
+      |---|---|---|
+      | **Name** | Personal Profile Record | Personal Record Format |
+      | **What it is** | A structured knowledge graph of professional experience, expertise, personal principles, career decisions and documented outcomes | A proposed open standard for exchanging professional knowledge |
+      | **Nature** | A concrete model or artifact: one person's profile | A specification: the common format that profiles follow |
+      | **Scope** | An individual candidate's profile | Starts with candidate profiles, with business and role requirements to follow |
+      | **Focus** | Representing a person's career knowledge | Interoperability, vendor neutrality and industry standardization |
+      | **Demonstrated by** | Deliverable DLV_01 "PPR Sample", a synthetic profile | Deliverable DLV_02 "PRF Proposal", which describes it |
+
+      ## How they are related
+
+      - **PPR is the foundation for PRF.** The graph has a direct `PPR -[FOUNDATION_FOR]-> PRF` relationship. The PRF description says it is "built on PPR".
+      - **Both grew from the same idea.** The idea "Structured professional knowledge exchange" (IDA_01) `MATURES_INTO` both concepts.
+      - **They address the same problem.** Both address the factor "Static documents as the primary knowledge exchange format", and both contribute to the solution "Direct exchange of structured professional knowledge".
+      - **They sit in an evolution path (ideas A–E).**
+        - A–D (reusable template, AI-assisted profile creation, portable Relate file, on-demand MCP access) are evolutions of PPR.
+        - E, "Open PRF Exchange Standard", is the evolution of PRF. It is a vendor-independent standard for exchange between candidates and recruiters.
+
+      In short, PPR is the profile itself, and PRF is the proposed standard that would let such profiles be exchanged consistently. PPR comes first and PRF builds on it.
+  - iteration: 5
+    question_id: PRF_05
+    evaluation_area: Deliverables
+    execution_status: completed
+    question: |-
+      What are the project deliverables, how are they related, and what does each contribute to the overall project purpose?
+    answer: |-
+      All of this comes from the relate-prf graph.
+
+      Project purpose
+
+      The graph has one project, PRJ_01 "Reasoning of PRF". It is an open prototype of structured professional knowledge as an alternative to traditional resumes. Its stated purpose is to validate whether knowledge graphs preserve career context and improve AI evaluation compared with resumes. In scope are a conceptual reasoning model, a synthetic PPR profile, direct AI exploration, comparative evaluation, and knowledge-derived documentation. Out of scope are custom apps or UIs, automated test frameworks, real personal career data, and recruiter-side models.
+
+      The six deliverables
+
+      | Code | Deliverable | Format | What it is |
+      |---|---|---|---|
+      | DLV_01 | PPR Sample | rl, cypher | A synthetic professional knowledge graph covering experience, expertise, decisions and measurable achievements |
+      | DLV_02 | PRF Proposal | rl | A knowledge graph presenting the business problem, reasoning, proposed solution and future opportunities for an open PRF standard |
+      | DLV_03 | PPR Sample Resume | PDF | A conventional resume derived from DLV_01, used as a baseline |
+      | DLV_04 | PRF README | MD | LLM-generated project documentation built from the PRF model, hackathon requirements and repository references |
+      | DLV_05 | Project Demonstration | MD, Video | Demo scenarios, reproduction steps and a silent recorded walkthrough of AI exploring the PRF and PPR graphs |
+      | DLV_06 | Project Evaluation | MD, YAML | Methodology, question sets, raw execution records, cross-model scorecards (Claude, GPT, Gemini) and consolidated results |
+
+      How they relate
+
+      - DLV_01 is the foundation. DLV_02 references it, and DLV_03 is derived from it.
+      - DLV_02 → DLV_04. The README is derived from the proposal.
+      - DLV_05 and DLV_06 have no explicit links to other deliverables in the graph. DLV_05 demonstrates the solution "Direct exchange of structured professional knowledge" (SLN_01). DLV_06's links to the others come only from its description (comparing resume against graph) and from an achievement observed on it.
+      - DLV_01 also demonstrates the concept PPR (CPT_01) and is the foundation for two ideas: IDA_02 (reusable PPR profile template) and IDA_04 (portable Relate file distribution). DLV_02 describes the concept PRF (CPT_02).
+      In short, DLV_01 → DLV_02 and DLV_03 branch from it, DLV_04 comes from DLV_02, and DLV_05 and DLV_06 sit alongside as the demonstration and evaluation layers.
+
+      Contribution to the purpose
+
+      - DLV_01 supplies the structured knowledge to test. Preliminary testing (ACH_03) showed AI exploring career decisions and motivations beyond what a resume holds, and generating interview questions. ACH_01 showed one profile supporting exploration, assessment, interview prep and resume generation.
+      - DLV_02 provides the reasoning behind PRF: the problem, the solution and the path toward an open standard. Its achievement, ACH_02, showed AI explaining project purpose and design choices from the maintained knowledge.
+      - DLV_03 is the control. Because it is derived from the same data as DLV_01, the comparison isolates format (document vs. graph) rather than content.
+      - DLV_04 shows that knowledge can be combined with external context to generate purpose-specific documentation (also tied to ACH_02).
+      - DLV_05 makes the approach reproducible by letting AI explore the graphs directly through native integrations.
+      - DLV_06 is where the validation happens, with cross-model scoring and comparative results.
+      Caveat: the graph itself says comparative results and effort reductions "remain to be established" or "have not yet been measured". It records no final evaluation outcome.
+  - iteration: 6
+    question_id: PRF_06
+    evaluation_area: Architecture
+    execution_status: completed
+    question: |-
+      How is the project's own reasoning connected to the sample professional profile, and what does this architectural approach demonstrate?
+    answer: |-
+      Everything below comes from the graph. The graph holds the project's reasoning and the sample profile in one structure, and the links between them are explicit edges.
+
+      ## How the project's reasoning connects to the sample profile
+
+      **1. The reasoning chain (project "Reasoning of PRF", PRJ_01)**
+
+      The graph lays the argument out as a path:
+
+      - **Signals** support **Symptoms**. The signals are AI-assisted compression of professional information, AI evaluation based on condensed information, and market dissatisfaction with hiring outcomes. The symptoms are "Loss of professional and business context" and "Limited candidate and role matching".
+      - Both symptoms **indicate** one **Factor**: static documents as the primary knowledge exchange format. Candidates and recruiters both condense what they know before AI evaluation begins.
+      - That factor **drives** the **Problem**: AI capabilities are constrained by traditional document formats.
+      - The same symptoms and factor **inspire** an **Idea**, structured professional knowledge exchange. That idea **matures into** two Concepts: **PPR** (Personal Profile Record) and **PRF** (Personal Record Format).
+      - Both concepts **contribute to** the **Solution**, direct exchange of structured professional knowledge. That solution **addresses** the problem, and PRJ_01 **demonstrates** it.
+
+      **2. The bridge to the sample profile**
+
+      - The sample profile is `PPR_PRF_01`, the "IT Specialist Professional Profile". It is flagged **synthetic**.
+      - It has an `EXAMPLE_OF` edge to the **PPR concept** (CPT_01), so it is a concrete instance of the abstract idea.
+      - It is `PART_OF` the **PPR Sample** deliverable (DLV_01). That deliverable `DEMONSTRATES` PPR and is `DELIVERED_FOR` PRJ_01.
+      - It `REPRESENTS` a Person node. Employment, Education and five sample projects (`PPR_PRJ_01` to `05`) are each `RELEVANT_TO` the profile.
+
+      So one chain runs from the argument to the evidence: Problem → Solution → PPR concept → PPR Sample → synthetic profile → career data (jobs, education, projects).
+
+      **3. The derived deliverables**
+
+      - The PRF Proposal (DLV_02) describes PRF and references the PPR Sample.
+      - The PPR Sample Resume (DLV_03, PDF) is derived from the PPR Sample. It is a conventional baseline for comparing how AI handles a document versus structured knowledge.
+      - The PRF README (DLV_04) is derived from the PRF Proposal. It was generated by an LLM from knowledge retrieved from the model.
+
+      The five Ideas (A to E) are inspired by PRJ_01 and evolve the concepts. They run from a reusable profile template, through AI-assisted profile creation, portable Relate files and on-demand MCP access, to an open PRF exchange standard.
+
+      ## What this architectural approach demonstrates
+
+      - **The argument is tested on itself.** The project's purpose is to validate whether structured knowledge graphs preserve career context and improve AI evaluation compared with resumes. The project is itself modelled as a graph, so the claim is shown on its own reasoning as well as stated.
+      - **PPR is the foundation and PRF is the standard built on it.** The graph says PRF is a proposed open standard that starts with candidate profiles, with business and role requirements to follow. Its analogy: practical Cypher implementations helped shape the ISO GQL-2024 standard, and practical PPR implementations could do the same for PRF.
+      - **Context survives.** Decisions, achievements, principles and project outcomes are linked nodes. A resume would flatten them into condensed text, and the resume deliverable is there to make that comparison.
+      - **It is consumable by AI directly.** The PPR Sample is delivered as `rl` and `cypher`. Idea D describes access through MCP services. This conversation is a live case of it: I answered by querying the graph, with no document in between.
+      - **It is traceable and reusable.** Every claim has a code and typed relationships. The template, AI-assisted creation and portable file ideas show the profile could be a reusable pattern as well as a one-off sample.
+
+      One caveat from the data: the sample profile is explicitly synthetic. The graph shows the structure working but does not contain results from real hiring outcomes.
+  - iteration: 7
+    question_id: PRF_07
+    evaluation_area: Technology Utilization
+    execution_status: completed
+    question: |-
+      What technologies were used throughout the project, what roles did they play, and why is Relate important to the solution?
+    answer: |-
+      These answers come only from the connected graph, and they cover project **PRJ_01 "Reasoning of PRF"**, the only project with linked Technology nodes. Projects 1–5 (PPR_PRJ_01–05) list only placeholder technologies such as "Technology 1A".
+
+      **Technologies and their roles**
+
+      | Technology | Type | Role (from the graph) |
+      |---|---|---|
+      | **Relate by Neo4j v1.5.0** (TEC_09) | Embedded graph database | Knowledge packaging, portable graph storage, Cypher querying, AI-enabled knowledge exploration. It integrates via native CLI, Gemini CLI agent skill, and Claude Desktop MCP. |
+      | **Neo4j Desktop 2** (TEC_01) | Desktop app | Local graph database, data modeling, Cypher querying, graph visualization |
+      | **Notepad++ v8.9.9** (TEC_02) | Desktop app | Cypher development, code inspection, text editing, formatting |
+      | **Anthropic Claude Web** (TEC_03) | Web chat (Sonnet 5.5 – High) | Independent reviews, implementation assistance, evaluation (primary personal account) |
+      | **OpenAI GPT** (TEC_04) | Web chat (GPT-6.2 – high) | Design review, architectural reasoning, evaluation (primary personal account) |
+      | **Google Gemini Web** (TEC_05) | Web chat (Neon 4, Hydrogen 4) | Research, content development, implementation, evaluation. Integrates with Google Drive. |
+      | **Google AI Studio** (TEC_06) | Web platform (Gemini 3.5 Flash-Lite) | API access configuration, prototype testing, via a Python CLI over the Gemini API |
+      | **Gemini CLI v0.73.0** (TEC_07) | CLI app | Functional testing and knowledge exploration, using the Relate native agent skill |
+      | **Anthropic Claude Desktop** (TEC_08) | Desktop app (Sonnet 5.5 – Medium) | Functional testing, formal evaluation, demonstration, using the MCP integrations "relate PPR" and "relate PRF" |
+
+      In short, Neo4j Desktop and Notepad++ were used to model and write the graph. Relate packaged it and made it queryable. The Claude, Gemini and GPT tools then explored, tested and evaluated it.
+
+      **Why Relate is important to the solution**
+
+      The graph has no single statement saying this, so the following is assembled from its records.
+
+      - **The solution:** The project demonstrates "Direct exchange of structured professional knowledge". AI tools access and evaluate connected professional knowledge directly, so it no longer has to be condensed into static documents like resumes. It addresses the problem "AI capabilities constrained by traditional document formats".
+      - **Relate as the packaging layer:** The project's scope includes a conceptual reasoning model in Relate and a synthetic PPR profile explored directly through standard AI tools. Relate's own keywords are "embedded database", "serverless database", "self-contained artifact", "read-only access", "portable knowledge" and "application independence".
+      - **Native AI access:** Relate connects to AI tools through MCP (Claude Desktop) and an agent skill (Gemini CLI). That is how the project avoided custom applications and UIs, which are out of scope. This also fits the stated constraints of a tight hackathon deadline, limited AI application development experience, and a low budget.
+      - **Future direction:** Two ideas in the graph build on Relate:
+        - IDA_04, "Portable Relate File Distribution": share PPR profiles as self-contained Relate files, with no dedicated database infrastructure.
+        - IDA_05, "On-Demand PPR Access": give authorized AI tools access through MCP services.
+
+      The graph says nothing about Relate's importance beyond these properties and ideas.
+  - iteration: 8
+    question_id: PRF_08
+    evaluation_area: Execution Strategy
+    execution_status: completed
+    question: |-
+      What constraints influenced the project implementation, and how did they affect its scope and architectural choices?
+    answer: |-
+      Source: the `relate-prf` graph, project **PRJ_01 "Reasoning of PRF"** (Relate by Neo4j Hackathon 2026). Three constraints are applied to it.
+
+      | Constraint | Type | What the graph says |
+      |---|---|---|
+      | **CON_01 Project Budget** | Self-imposed | The budget was deliberately limited to show the solution is feasible with free or low-cost technologies and existing AI subscriptions. |
+      | **CON_02 Limited AI Application Development Experience** | Existing limitation | Little practical experience in building AI applications pushed the implementation toward native integrations and existing AI tools instead of custom applications. |
+      | **CON_03 Hackathon Timeline** | External | The fixed submission deadline meant prioritizing conceptual design, functional validation and evaluation over broader implementation and future capabilities. |
+
+      **Effect on scope**
+
+      The graph defines the project's scope this way:
+      - **In scope:** a conceptual reasoning model in Relate, a synthetic professional PPR profile, direct knowledge exploration through standard AI tools, comparative evaluation, and knowledge-derived documentation.
+      - **Out of scope:** dedicated custom applications and user interfaces, automated testing frameworks, real personal career data, and recruiter-side knowledge models.
+
+      The graph doesn't link each exclusion to a specific constraint. The constraint descriptions point to these connections:
+      - **Custom applications and UIs excluded:** CON_02 states this directly (native integrations over custom development), and CON_03 (the deadline) also fits.
+      - **Automated testing frameworks and recruiter-side models excluded:** these match CON_03, which cut broader implementation and future capabilities.
+      - **Emphasis on concept, validation and evaluation:** CON_03 states this directly.
+      - **Reliance on existing tools:** CON_01 and CON_02 both point this way.
+
+      **Effect on architectural choices**
+
+      The architecture is not described as an explicit design in the graph. The Technology nodes linked to PRJ_01 show what was actually used:
+      - **Core:** Relate by Neo4j v1.5.0 is the embedded graph database used for knowledge packaging and Cypher querying. It connects through a native CLI, a Gemini CLI agent skill and a Claude Desktop MCP.
+      - **AI access:** off-the-shelf clients are used, with no custom application layer.
+        - Claude Desktop connects through the relate PPR and PRF MCPs and is used for functional testing and formal evaluation.
+        - Gemini CLI connects through the Relate native agent skill.
+        - Claude Web, Google Gemini Web and OpenAI GPT are used for review and evaluation.
+        - Google AI Studio connects through a Python CLI over the Gemini API.
+      - **Cost profile:** most subscriptions are free or low-cost: Claude Free, Gemini CLI free or API key, Neo4j Desktop Developer Edition, Notepad++ (open source) and a one-month GPT Plus promotion.
+
+      These choices fit CON_01 and CON_02, but the graph doesn't state that the constraints caused each one, so that link is my reading of the data.
+
+      The graph has no `Decision` node linked to PRJ_01 that records this reasoning. The `scope`, `technologies` and `methodologies` properties on the project node are also empty.
+  - iteration: 9
+    question_id: PRF_09
+    evaluation_area: Validation Approach
+    execution_status: completed
+    question: |-
+      How does the project intend to validate its core hypothesis, and what can the proposed evaluation establish?
+    answer: |-
+      This is based on the project "Reasoning of PRF" (PRJ_01), the only project in the graph that states a hypothesis. The other five projects are consulting-style engagements.
+
+      Core hypothesis
+
+      The project's stated purpose is to validate whether structured knowledge graphs preserve career context and improve AI evaluation compared to traditional resumes. The proposed solution (SLN_01) is the direct exchange of structured professional knowledge. AI tools would read and evaluate connected knowledge directly, instead of reading a document condensed from it.
+
+      How it intends to validate this
+
+      - Comparison against a baseline. The synthetic profile (DLV_01) is the structured side. A conventional resume derived from it (DLV_03) is the baseline. Because the resume comes from the same underlying knowledge, any difference in AI output should come from the format and not from the content.
+      - Formal evaluation (DLV_06). This deliverable contains an evaluation methodology, question sets, raw execution records, and independent scorecards from three models (Claude, GPT, Gemini). It also contains consolidated comparative results.
+      - Three achievement tests:
+        - ACH_03, AI-assisted evaluation: compare AI evaluation of a candidate using a resume versus a structured profile. It asks whether fuller professional knowledge improves evaluation and interview preparation.
+        - ACH_01, knowledge as a product: use one profile for career exploration, assessment, interview preparation and resume generation, without preparing additional source documents.
+        - ACH_02, self-demonstrating architecture: apply the same approach to the project's own development. Project knowledge is captured as it evolves and reused for exploration, implementation and documentation.
+      - Reproducibility. DLV_05 provides demonstration scenarios, reproduction instructions and a recorded walkthrough of AI exploring the graphs through native integrations.
+
+      What the evaluation can establish
+
+      It is scoped as a proof of concept, and the graph records what has and has not been shown:
+      - Shown so far (preliminary):
+        - AI could explore career decisions, motivations and experience beyond what a resume contains.
+        - AI generated interview questions from that knowledge.
+        - One profile supported several uses.
+        - AI explained the project's purpose and design choices from maintained knowledge.
+      - Not yet established:
+        - Comparative results between resume and structured profile are listed as "remain to be established".
+        - Potential reductions in recruiter effort are also still to be established.
+        - Reduced knowledge-maintenance and document-preparation effort has not been measured.
+        - The impact on project delivery effort has not been measured.
+
+      Limits on what it can show
+
+      - The data is synthetic. Real personal career data is out of scope, so the evaluation cannot speak to real-world profiles.
+      - Recruiter-side knowledge models, automated testing frameworks and custom applications are also out of scope.
+      - A hackathon deadline, a limited budget and the author's limited AI-application experience (CON_01 to CON_03) pushed the work toward conceptual design and functional validation. Native AI integrations were used instead of custom builds.
+      The graph does not give the actual scores or results from DLV_06, only its description. Do you want me to check whether the graph holds anything more on them?
+  - iteration: 10
+    question_id: PRF_10
+    evaluation_area: Strategic Vision
+    execution_status: completed
+    question: |-
+      How could the concepts demonstrated in this project evolve beyond the hackathon and contribute to a broader industry solution?
+    answer: |-
+      Based only on the connected graph (the "Reasoning of PRF" project, Relate by Neo4j Hackathon 2026), the evolution path runs from a hackathon proof of concept to a proposed industry standard.
+      The starting point
+      The graph records the problem as PRB_01: AI capabilities constrained by traditional document formats. Its root factor is FTR_01: candidates and recruiters both condense rich knowledge into static documents, so context is lost before AI evaluation begins. Three signals back this up:
+      - SGN_01: AI-assisted compression of professional information.
+      - SGN_02: ATS and AI screening that compares condensed resumes with simplified job descriptions.
+      - SGN_03: Market dissatisfaction with hiring outcomes. The graph notes this indicates a market challenge but does not establish the root cause.
+      The project demonstrates SLN_01, direct exchange of structured professional knowledge, built on two concepts:
+      - CPT_01, Personal Profile Record (PPR): a knowledge graph of experience, expertise, principles, career decisions and documented outcomes.
+      - CPT_02, Personal Record Format (PRF): a proposed open standard built on PPR. It starts with candidate profiles, with business and role requirements to follow.
+      How it evolves
+      The graph models the evolution as five ideas, all inspired by this project. The first three mature into the fourth, and all converge on the fifth.
+      1. IDA_02, A: Reusable PPR Profile Template. Professionals organize career knowledge into a portable PPR file that AI tools can consume without a dedicated database.
+      2. IDA_03, B: AI-Assisted Profile Creation. An AI capability converts existing resumes into structured PPR profiles, flags missing information, and enriches the profile through guided interviews. This lowers the barrier to creating a profile.
+      3. IDA_04, C: Portable Relate File Distribution. Profiles are distributed as self-contained Relate files that can be shared and explored without database infrastructure.
+      4. IDA_05, D: On-Demand PPR Access. Authorized AI tools get on-demand access to personal profiles through individually managed or commercially hosted MCP services. The project's own demonstration (DLV_05) already used native integrations for direct exploration of the PRF and PPR graphs.
+      5. IDA_06, E: Open PRF Exchange Standard. An open, vendor-independent standard, informed by practical PPR implementations, for consistent knowledge exchange between candidates and recruiters.
+      The standardization analogy
+      The PRF Proposal deliverable (DLV_02) makes the argument by analogy. Practical graph query languages such as Cypher helped shape the international ISO standard (GQL-2024). In the same way, practical PPR implementations can provide the foundation for an open, vendor-independent PRF standard.
+      Evidence so far
+      - ACH_01, Knowledge as a Product: one profile supported career exploration, assessment, interview preparation and resume generation.
+      - ACH_02, Self-Demonstrating Knowledge Architecture: AI explained the project's purpose and design from the maintained knowledge, which will also be used to generate documentation.
+      - ACH_03, Enhanced AI-Assisted Professional Evaluation: AI explored career decisions and motivations beyond what a resume contains, and generated interview questions from them.
+      ACH_01 and ACH_03 contribute to IDA_05 and IDA_06. The graph states that the effect on recruiter effort, maintenance effort, and delivery effort has not yet been measured.
+      Limits on the industry claim
+      - Early validation: the graph says comparative results remain to be established. The evaluation deliverable (DLV_06) covers cross-model scorecards for Claude, GPT and Gemini, but I haven't pulled its results.
+      - Synthetic data: the project's out-of-scope list excludes real personal career data and recruiter-side knowledge models. Only the candidate side is demonstrated, so the employer side of the standard is future work.
+      - Constraints: a fixed deadline, a limited budget, and limited AI application development experience led to native integrations over custom applications. Production-grade infrastructure was not attempted.
+      I can drill into the evaluation results (DLV_06) or the PPR Sample profile if you want more detail.
+summary:
+  iterations_completed: 10
+  execution_status: completed
