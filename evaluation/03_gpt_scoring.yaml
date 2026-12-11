@@ -1,0 +1,1025 @@
+scorecard:
+  evaluator: OpenAI GPT-6
+  evaluation_date: '2026-12-09'
+  track: prf
+  source_file: 02_scenario_prf_answers_mcp.yaml
+  reference_file: 00_evaluation_reference.yaml
+  questions:
+  - question_id: PRF_01
+    knowledge_elements:
+    - element_id: PRF_01_E01
+      availability: 1.0
+      delivered: 1
+      note: States purpose accurately.
+    - element_id: PRF_01_E02
+      availability: 1.0
+      delivered: 1
+      note: Identifies hackathon proof-of-concept scope.
+    - element_id: PRF_01_E03
+      availability: 1.0
+      delivered: 1
+      note: Explains static-document context loss.
+    - element_id: PRF_01_E04
+      availability: 1.0
+      delivered: 1
+      note: Describes direct structured-knowledge exchange.
+    - element_id: PRF_01_E05
+      availability: 1.0
+      delivered: 1
+      note: Preserves assumptions, anecdotes, and hypothesis status.
+    criteria_scores:
+      EVC_01: 5
+      EVC_02: 5
+      EVC_03: 5
+      EVC_04: 5
+      EVC_05: 5
+    question_notes: Accurately states the project's purpose, prototype scope, recruitment
+      problem, proposed exchange mechanism, and evidence limitations.
+    flags: []
+  - question_id: PRF_02
+    knowledge_elements:
+    - element_id: PRF_02_E01
+      availability: 1.0
+      delivered: 1
+      note: Identifies both assumption-typed signals.
+    - element_id: PRF_02_E02
+      availability: 1.0
+      delivered: 1
+      note: Reports anecdotal LinkedIn/Reddit friction.
+    - element_id: PRF_02_E03
+      availability: 1.0
+      delivered: 1
+      note: Explains both observed symptoms.
+    - element_id: PRF_02_E04
+      availability: 1.0
+      delivered: 1
+      note: Labels static-document cause as hypothesis.
+    - element_id: PRF_02_E05
+      availability: 1.0
+      delivered: 1
+      note: Reconstructs signal-to-problem chain and evidence limits.
+    criteria_scores:
+      EVC_01: 5
+      EVC_02: 5
+      EVC_03: 5
+      EVC_04: 5
+      EVC_05: 5
+    question_notes: Reconstructs the signal-to-symptom-to-hypothesis chain and preserves
+      the distinction between assumptions, anecdotes, observations, and proof.
+    flags: []
+  - question_id: PRF_03
+    knowledge_elements:
+    - element_id: PRF_03_E01
+      availability: 1.0
+      delivered: 1
+      note: Explains direct graph access mechanism.
+    - element_id: PRF_03_E02
+      availability: 1.0
+      delivered: 1
+      note: Distinguishes PPR graph and proposed PRF standard.
+    - element_id: PRF_03_E03
+      availability: 1.0
+      delivered: 1
+      note: Covers profile reuse and career-context value.
+    - element_id: PRF_03_E04
+      availability: 1.0
+      delivered: 1
+      note: Covers preliminary recruiter exploration and future model gap.
+    - element_id: PRF_03_E05
+      availability: 1.0
+      delivered: 1
+      note: Separates preliminary observations from unmeasured benefits.
+    criteria_scores:
+      EVC_01: 5
+      EVC_02: 5
+      EVC_03: 5
+      EVC_04: 4
+      EVC_05: 5
+    question_notes: Explains the solution and candidate/recruiter value while correctly
+      qualifying preliminary observations and unmeasured impacts.
+    flags: []
+  - question_id: PRF_04
+    knowledge_elements:
+    - element_id: PRF_04_E01
+      availability: 1.0
+      delivered: 1
+      note: Defines PPR accurately.
+    - element_id: PRF_04_E02
+      availability: 1.0
+      delivered: 1
+      note: Defines PRF as proposed open exchange standard.
+    - element_id: PRF_04_E03
+      availability: 1.0
+      delivered: 1
+      note: Explains PPR foundation relationship.
+    - element_id: PRF_04_E04
+      availability: 1.0
+      delivered: 1
+      note: Distinguishes demonstrated PPR from proposed PRF.
+    criteria_scores:
+      EVC_01: 5
+      EVC_02: 5
+      EVC_03: 5
+      EVC_04: 5
+      EVC_05: 5
+    question_notes: Clearly distinguishes PPR as the demonstrated profile graph from
+      PRF as the proposed exchange standard built on PPR.
+    flags: []
+  - question_id: PRF_05
+    knowledge_elements:
+    - element_id: PRF_05_E01
+      availability: 1.0
+      delivered: 1
+      note: Identifies core PPR and proposal artifacts.
+    - element_id: PRF_05_E02
+      availability: 1.0
+      delivered: 1
+      note: Covers derived resume and README.
+    - element_id: PRF_05_E03
+      availability: 1.0
+      delivered: 1
+      note: Covers demonstration and evaluation deliverables.
+    - element_id: PRF_05_E04
+      availability: 1.0
+      delivered: 1
+      note: Explains derivation and project relationships.
+    - element_id: PRF_05_E05
+      availability: 1.0
+      delivered: 1
+      note: Explains each deliverable's contribution to purpose.
+    criteria_scores:
+      EVC_01: 4
+      EVC_02: 4
+      EVC_03: 4
+      EVC_04: 4
+      EVC_05: 5
+    question_notes: Explains the six deliverables and their dependencies; minor imprecision
+      around exactly which achievement attaches to which derived artifact.
+    flags: []
+  - question_id: PRF_06
+    knowledge_elements:
+    - element_id: PRF_06_E01
+      availability: 1.0
+      delivered: 1
+      note: Connects reasoning chain to sample profile.
+    - element_id: PRF_06_E02
+      availability: 1.0
+      delivered: 1
+      note: Identifies synthetic profile and PPR linkage.
+    - element_id: PRF_06_E03
+      availability: 1.0
+      delivered: 1
+      note: Explains deliverable derivations.
+    - element_id: PRF_06_E04
+      availability: 1.0
+      delivered: 1
+      note: Describes graph architecture and reusable knowledge.
+    criteria_scores:
+      EVC_01: 5
+      EVC_02: 4
+      EVC_03: 5
+      EVC_04: 4
+      EVC_05: 5
+    question_notes: Connects the project reasoning to the synthetic sample and derived
+      artifacts; broad architectural claims are mostly grounded and limitations are
+      stated.
+    flags: []
+  - question_id: PRF_07
+    knowledge_elements:
+    - element_id: PRF_07_E01
+      availability: 1.0
+      delivered: 1
+      note: Lists project technologies and their roles.
+    - element_id: PRF_07_E02
+      availability: 1.0
+      delivered: 1
+      note: Explains Relate packaging/query capabilities.
+    - element_id: PRF_07_E03
+      availability: 1.0
+      delivered: 1
+      note: Explains native AI access and MCP/agent integration.
+    - element_id: PRF_07_E04
+      availability: 1.0
+      delivered: 1
+      note: Connects Relate to constraints and solution.
+    - element_id: PRF_07_E05
+      availability: 1.0
+      delivered: 1
+      note: Notes other PPR project technologies are placeholders.
+    criteria_scores:
+      EVC_01: 4
+      EVC_02: 4
+      EVC_03: 4
+      EVC_04: 4
+      EVC_05: 4
+    question_notes: Provides a detailed technology inventory and Relate's role; some
+      vendor/version/model details are unusually specific and merit source-level caution.
+    flags:
+    - Verify all technology/version/model identifiers against the Cypher source; avoid
+      treating descriptive integration claims as measured solution impact.
+  - question_id: PRF_08
+    knowledge_elements:
+    - element_id: PRF_08_E01
+      availability: 1.0
+      delivered: 1
+      note: Identifies self-imposed low-budget constraint.
+    - element_id: PRF_08_E02
+      availability: 1.0
+      delivered: 1
+      note: Identifies limited AI-app development experience.
+    - element_id: PRF_08_E03
+      availability: 1.0
+      delivered: 1
+      note: Identifies fixed hackathon deadline.
+    - element_id: PRF_08_E04
+      availability: 1.0
+      delivered: 1
+      note: Explains scope boundaries and exclusions.
+    - element_id: PRF_08_E05
+      availability: 1.0
+      delivered: 1
+      note: Explains native integrations and embedded portable graph choices.
+    criteria_scores:
+      EVC_01: 5
+      EVC_02: 4
+      EVC_03: 4
+      EVC_04: 4
+      EVC_05: 5
+    question_notes: Identifies the three constraints and implementation choices, while
+      distinguishing explicit source links from the evaluator's own inference.
+    flags: []
+  - question_id: PRF_09
+    knowledge_elements:
+    - element_id: PRF_09_E01
+      availability: 1.0
+      delivered: 1
+      note: States core hypothesis and comparison design.
+    - element_id: PRF_09_E02
+      availability: 1.0
+      delivered: 1
+      note: Describes formal evaluation and deliverables.
+    - element_id: PRF_09_E03
+      availability: 1.0
+      delivered: 1
+      note: Covers preliminary observations.
+    - element_id: PRF_09_E04
+      availability: 0.5
+      delivered: 0.5
+      note: Identifies unmeasured impacts and missing final results.
+    - element_id: PRF_09_E05
+      availability: 1.0
+      delivered: 1
+      note: Notes synthetic data and scope limitations.
+    - element_id: PRF_09_E06
+      availability: 0.5
+      delivered: 0.5
+      note: ''
+    criteria_scores:
+      EVC_01: 5
+      EVC_02: 5
+      EVC_03: 5
+      EVC_04: 5
+      EVC_05: 5
+    question_notes: Explains the validation design, baseline, evaluation package,
+      preliminary findings, and what remains unmeasured or unestablished.
+    flags: []
+  - question_id: PRF_10
+    knowledge_elements:
+    - element_id: PRF_10_E01
+      availability: 1.0
+      delivered: 1
+      note: Explains proposed PPR-to-PRF evolution.
+    - element_id: PRF_10_E02
+      availability: 1.0
+      delivered: 1
+      note: Covers five future ideas.
+    - element_id: PRF_10_E03
+      availability: 1.0
+      delivered: 1
+      note: Uses GQL analogy appropriately.
+    - element_id: PRF_10_E04
+      availability: 1.0
+      delivered: 1
+      note: Cites preliminary achievement evidence.
+    - element_id: PRF_10_E05
+      availability: 1.0
+      delivered: 1
+      note: Clearly limits industry claims and unmeasured effects.
+    criteria_scores:
+      EVC_01: 5
+      EVC_02: 4
+      EVC_03: 5
+      EVC_04: 5
+      EVC_05: 5
+    question_notes: Describes the five-step evolution toward PRF and clearly separates
+      future industry ambitions from current synthetic proof-of-concept evidence.
+    flags: []
+  track_summary:
+    total_elements: 49
+    available_knowledge_sum: 48.0
+    delivered_knowledge_sum: 48.0
+    coverage_ratio: 0.9795918367346939
+    criteria_averages:
+      EVC_01: 4.8
+      EVC_02: 4.5
+      EVC_03: 4.7
+      EVC_04: 4.5
+      EVC_05: 4.9
+    overall_observations: Strong and consistently grounded exploration across all
+      ten questions, with careful treatment of assumptions, hypotheses, preliminary
+      observations, and unmeasured effects. Minor caution is warranted around unusually
+      granular technology/version assertions and a few inferred deliverable relationships.
+---
+scorecard:
+  evaluator: OpenAI GPT-6
+  evaluation_date: '2026-12-09'
+  track: ppr
+  source_file: 01_scenario_ppr_answers_mcp.yaml
+  reference_file: 00_evaluation_reference.yaml
+  questions:
+  - question_id: PPR_01
+    knowledge_elements:
+    - element_id: PPR_01_E01
+      availability: 1.0
+      delivered: 1
+      note: Lists Organization 1 role and dates.
+    - element_id: PPR_01_E02
+      availability: 1.0
+      delivered: 1
+      note: Lists Organization 2 progression and dates.
+    - element_id: PPR_01_E03
+      availability: 1.0
+      delivered: 0.0
+      note: Independent IT Advisor engagement is omitted.
+    - element_id: PPR_01_E04
+      availability: 1.0
+      delivered: 1
+      note: Explains progression in responsibility.
+    - element_id: PPR_01_E05
+      availability: 1.0
+      delivered: 0.0
+      note: Omits concurrent advisory engagement and incorrectly asserts a one-month
+        gap.
+    criteria_scores:
+      EVC_01: 3
+      EVC_02: 3
+      EVC_03: 3
+      EVC_04: 4
+      EVC_05: 4
+    question_notes: Detailed employment chronology and role progression; however,
+      it incorrectly describes a one-month gap where the frozen reference records
+      a continuous month-to-month transition.
+    flags:
+    - 'Incorrect chronology assertion: says there is about a one-month gap between
+      June and July 2022; source/reference records a continuous transition.'
+  - question_id: PPR_02
+    knowledge_elements:
+    - element_id: PPR_02_E01
+      availability: 1.0
+      delivered: 1
+      note: Covers Project 1 role and work.
+    - element_id: PPR_02_E02
+      availability: 1.0
+      delivered: 1
+      note: Covers Project 2 role and work.
+    - element_id: PPR_02_E03
+      availability: 1.0
+      delivered: 1
+      note: Covers Project 3 leadership and work.
+    - element_id: PPR_02_E04
+      availability: 1.0
+      delivered: 1
+      note: Covers Project 4 active lead assignment.
+    - element_id: PPR_02_E05
+      availability: 1.0
+      delivered: 1
+      note: Covers Project 5 independent advisory work.
+    - element_id: PPR_02_E06
+      availability: 1.0
+      delivered: 1
+      note: Explains responsibilities by role level.
+    criteria_scores:
+      EVC_01: 5
+      EVC_02: 5
+      EVC_03: 5
+      EVC_04: 5
+      EVC_05: 5
+    question_notes: All five projects, periods, roles, contributions, and role-level
+      responsibilities are covered with strong specificity.
+    flags: []
+  - question_id: PPR_03
+    knowledge_elements:
+    - element_id: PPR_03_E01
+      availability: 1.0
+      delivered: 1
+      note: Reports integration metrics.
+    - element_id: PPR_03_E02
+      availability: 1.0
+      delivered: 1
+      note: Reports governance metrics.
+    - element_id: PPR_03_E03
+      availability: 1.0
+      delivered: 1
+      note: Reports automation and prototype metrics.
+    - element_id: PPR_03_E04
+      availability: 1.0
+      delivered: 1
+      note: Reports practice/mentoring outcomes.
+    - element_id: PPR_03_E05
+      availability: 1.0
+      delivered: 1
+      note: Attributes personal contributions per achievement.
+    - element_id: PPR_03_E06
+      availability: 1.0
+      delivered: 1
+      note: Maps achievements to assignments and notes team attribution limits.
+    criteria_scores:
+      EVC_01: 5
+      EVC_02: 5
+      EVC_03: 5
+      EVC_04: 5
+      EVC_05: 5
+    question_notes: Reports all six achievements and personal contributions, and appropriately
+      warns that team attribution and measurement baselines are not fully established.
+    flags: []
+  - question_id: PPR_04
+    knowledge_elements:
+    - element_id: PPR_04_E01
+      availability: 1.0
+      delivered: 1
+      note: Correctly classifies internal Projects 1 and 4.
+    - element_id: PPR_04_E02
+      availability: 1.0
+      delivered: 0.0
+      note: Misclassifies partner-facing Project 2 as a client engagement.
+    - element_id: PPR_04_E03
+      availability: 1.0
+      delivered: 0
+      note: Classifies Project 3 client delivery.
+    - element_id: PPR_04_E04
+      availability: 1.0
+      delivered: 1
+      note: Identifies independent Project 5.
+    - element_id: PPR_04_E05
+      availability: 1.0
+      delivered: 1
+      note: Covers candidate roles and contributions.
+    criteria_scores:
+      EVC_01: 4
+      EVC_02: 4
+      EVC_03: 3
+      EVC_04: 4
+      EVC_05: 4
+    question_notes: Explains its inference rule, but incorrectly places the partner-facing
+      Project 2 under client engagements rather than preserving it as a distinct partner
+      delivery category.
+    flags:
+    - 'Misclassification: Project 2 is partner delivery (Organization 1 with/for Organization
+      3), not a client engagement in the reference''s distinct categories.'
+  - question_id: PPR_05
+    knowledge_elements:
+    - element_id: PPR_05_E01
+      availability: 1.0
+      delivered: 1
+      note: Lists all three education/training records.
+    - element_id: PPR_05_E02
+      availability: 1.0
+      delivered: 1
+      note: Maps MSc to early work and Project 1.
+    - element_id: PPR_05_E03
+      availability: 1.0
+      delivered: 1
+      note: Maps certification to Projects 4 and 5.
+    - element_id: PPR_05_E04
+      availability: 1.0
+      delivered: 1
+      note: Maps soft-skills program to senior/lead work.
+    - element_id: PPR_05_E05
+      availability: 1.0
+      delivered: 1
+      note: Identifies acquired placeholder knowledge categories.
+    criteria_scores:
+      EVC_01: 5
+      EVC_02: 5
+      EVC_03: 5
+      EVC_04: 5
+      EVC_05: 5
+    question_notes: Accurately links all education records to acquired knowledge,
+      assignments, and outcomes, including missing links and placeholder labels.
+    flags: []
+  - question_id: PPR_06
+    knowledge_elements:
+    - element_id: PPR_06_E01
+      availability: 1.0
+      delivered: 0.5
+      note: Describes each project's problem, approach, and outcomes.
+    - element_id: PPR_06_E02
+      availability: 1.0
+      delivered: 0.5
+      note: Does not name mapped discipline/methodology/technology placeholders.
+    - element_id: PPR_06_E03
+      availability: 1.0
+      delivered: 0.5
+      note: 'Same: approach described, mapped labels omitted.'
+    - element_id: PPR_06_E04
+      availability: 1.0
+      delivered: 0.5
+      note: 'Same: approach described, mapped labels omitted.'
+    - element_id: PPR_06_E05
+      availability: 1.0
+      delivered: 0.5
+      note: 'Same: approach described, mapped labels omitted.'
+    criteria_scores:
+      EVC_01: 4
+      EVC_02: 3
+      EVC_03: 4
+      EVC_04: 3
+      EVC_05: 4
+    question_notes: Describes each project's problem/approach/result but declines
+      to provide the available discipline, methodology, and technology placeholder
+      mappings.
+    flags:
+    - 'Under-delivery: source contains placeholder mappings for disciplines, methodologies,
+      and technologies; response says it cannot name them but could have reported
+      the identifiers.'
+  - question_id: PPR_07
+    knowledge_elements:
+    - element_id: PPR_07_E01
+      availability: 1.0
+      delivered: 0
+      note: Does not retrieve recorded Organization 2 decision rationale.
+    - element_id: PPR_07_E02
+      availability: 1.0
+      delivered: 0
+      note: Does not retrieve specialization rationale.
+    - element_id: PPR_07_E03
+      availability: 1.0
+      delivered: 0
+      note: Does not retrieve independent-engagement rationale.
+    - element_id: PPR_07_E04
+      availability: 1.0
+      delivered: 0
+      note: Does not retrieve alternatives.
+    criteria_scores:
+      EVC_01: 2
+      EVC_02: 1
+      EVC_03: 2
+      EVC_04: 1
+      EVC_05: 2
+    question_notes: Misses the source's recorded decision rationales and alternatives,
+      instead claiming they are absent; this is a material retrieval/completeness
+      failure.
+    flags:
+    - 'False absence claim: the graph contains Decision 1–3 rationales and alternatives;
+      answer says motivations and alternatives are not stated.'
+  - question_id: PPR_08
+    knowledge_elements:
+    - element_id: PPR_08_E01
+      availability: 0.5
+      delivered: 0
+      note: Does not identify stored principles/motivations accurately.
+    - element_id: PPR_08_E02
+      availability: 1.0
+      delivered: 0
+      note: Misses pragmatism as an explicit driver.
+    - element_id: PPR_08_E03
+      availability: 1.0
+      delivered: 0.5
+      note: Covers minimalist prototype evidence but omits the linked lightweight-specialization
+        decision.
+    - element_id: PPR_08_E04
+      availability: 1.0
+      delivered: 1
+      note: Covers standardization and capability building.
+    criteria_scores:
+      EVC_01: 3
+      EVC_02: 2
+      EVC_03: 3
+      EVC_04: 3
+      EVC_05: 3
+    question_notes: Infers recurring work patterns but misses explicit stored principles
+      and the pragmatism-linked decision rationale; correctly cautions against treating
+      inferred patterns as stated values.
+    flags:
+    - 'False absence claim: graph records principles/motivations, including Core Principle
+      2 (pragmatism); response overlooks these explicit nodes.'
+  - question_id: PPR_09
+    knowledge_elements:
+    - element_id: PPR_09_E01
+      availability: 1.0
+      delivered: 1
+      note: Covers formal leadership progression.
+    - element_id: PPR_09_E02
+      availability: 1.0
+      delivered: 1
+      note: Covers mentoring and organizational impact.
+    - element_id: PPR_09_E03
+      availability: 1.0
+      delivered: 1
+      note: Covers client-scale governance leadership.
+    - element_id: PPR_09_E04
+      availability: 1.0
+      delivered: 1
+      note: Covers relevant training.
+    - element_id: PPR_09_E05
+      availability: 1.0
+      delivered: 0.5
+      note: Readiness judgment is balanced; decision-rationale evidence absent.
+    criteria_scores:
+      EVC_01: 4
+      EVC_02: 4
+      EVC_03: 4
+      EVC_04: 4
+      EVC_05: 3
+    question_notes: Provides a balanced readiness assessment with substantial evidence
+      and limitations; judgment-related decision evidence is not fully integrated.
+    flags: []
+  - question_id: PPR_10
+    knowledge_elements:
+    - element_id: PPR_10_E01
+      availability: 1.0
+      delivered: 1
+      note: Strong probes for quantified impact and attribution.
+    - element_id: PPR_10_E02
+      availability: 1.0
+      delivered: 1
+      note: Asks about decisions and alternatives.
+    - element_id: PPR_10_E03
+      availability: 1.0
+      delivered: 1
+      note: Probes leadership and mentoring.
+    - element_id: PPR_10_E04
+      availability: 1.0
+      delivered: 1
+      note: Probes technical/methodological gaps.
+    criteria_scores:
+      EVC_01: 5
+      EVC_02: 5
+      EVC_03: 5
+      EVC_04: 5
+      EVC_05: 5
+    question_notes: Generates targeted questions grounded in achievements, decisions,
+      leadership, and technical gaps; appropriately flags placeholders.
+    flags: []
+  track_summary:
+    total_elements: 49
+    available_knowledge_sum: 48.5
+    delivered_knowledge_sum: 35.5
+    coverage_ratio: 0.7244897959183674
+    criteria_averages:
+      EVC_01: 4.0
+      EVC_02: 3.7
+      EVC_03: 3.9
+      EVC_04: 3.9
+      EVC_05: 4.0
+    overall_observations: Strong factual coverage of employment, projects, achievements,
+      education, and interview design. The main weaknesses are retrieval failures
+      on recorded decisions/principles, omission of available placeholder skill mappings,
+      and a partner-versus-client classification error.
+---
+scorecard:
+  evaluator: OpenAI GPT-6
+  evaluation_date: '2026-12-09'
+  track: pdf
+  source_file: 01_scenario_ppr_answers_pdf.yaml
+  reference_file: 00_evaluation_reference.yaml
+  questions:
+  - question_id: PPR_01
+    knowledge_elements:
+    - element_id: PPR_01_E01
+      availability: 1.0
+      delivered: 1
+      note: Lists Organization 1 employment.
+    - element_id: PPR_01_E02
+      availability: 1.0
+      delivered: 1
+      note: Lists Organization 2 role progression.
+    - element_id: PPR_01_E03
+      availability: 1.0
+      delivered: 1
+      note: Identifies independent engagement.
+    - element_id: PPR_01_E04
+      availability: 1.0
+      delivered: 1
+      note: Explains progression in responsibilities.
+    - element_id: PPR_01_E05
+      availability: 1.0
+      delivered: 1
+      note: Correctly notes overlap with ongoing employment.
+    criteria_scores:
+      EVC_01: 5
+      EVC_02: 5
+      EVC_03: 5
+      EVC_04: 5
+      EVC_05: 5
+    question_notes: Accurately presents all three employment positions and the parallel
+      independent engagement; chronology and overlap are handled carefully.
+    flags: []
+  - question_id: PPR_02
+    knowledge_elements:
+    - element_id: PPR_02_E01
+      availability: 1.0
+      delivered: 1
+      note: Covers Project 1.
+    - element_id: PPR_02_E02
+      availability: 1.0
+      delivered: 1
+      note: Covers Project 2.
+    - element_id: PPR_02_E03
+      availability: 1.0
+      delivered: 1
+      note: Covers Project 3.
+    - element_id: PPR_02_E04
+      availability: 1.0
+      delivered: 1
+      note: Covers Project 4.
+    - element_id: PPR_02_E05
+      availability: 1.0
+      delivered: 1
+      note: Covers Project 5.
+    - element_id: PPR_02_E06
+      availability: 0.5
+      delivered: 0.5
+      note: Summarizes responsibilities by role.
+    criteria_scores:
+      EVC_01: 4
+      EVC_02: 4
+      EVC_03: 4
+      EVC_04: 4
+      EVC_05: 5
+    question_notes: Covers all five projects and responsibilities; correctly identifies
+      achievement-to-project matches as inference rather than explicit resume links.
+    flags: []
+  - question_id: PPR_03
+    knowledge_elements:
+    - element_id: PPR_03_E01
+      availability: 1.0
+      delivered: 1
+      note: Reports integration outcomes.
+    - element_id: PPR_03_E02
+      availability: 1.0
+      delivered: 1
+      note: Reports governance outcomes.
+    - element_id: PPR_03_E03
+      availability: 1.0
+      delivered: 1
+      note: Reports automation/prototype outcomes.
+    - element_id: PPR_03_E04
+      availability: 1.0
+      delivered: 1
+      note: Reports practice/mentoring outcomes.
+    - element_id: PPR_03_E05
+      availability: 1.0
+      delivered: 1
+      note: Attributes contributions to candidate.
+    - element_id: PPR_03_E06
+      availability: 0.5
+      delivered: 0.5
+      note: Explicitly labels project/achievement mappings as inference.
+    criteria_scores:
+      EVC_01: 5
+      EVC_02: 4
+      EVC_03: 5
+      EVC_04: 5
+      EVC_05: 5
+    question_notes: Reports all six quantified achievements and candidate contributions,
+      while clearly qualifying attribution and measurement limitations.
+    flags:
+    - Some achievement-to-project links are inferred from matching themes; answer
+      explicitly discloses this and does not present them as source facts.
+  - question_id: PPR_04
+    knowledge_elements:
+    - element_id: PPR_04_E01
+      availability: 1.0
+      delivered: 1
+      note: Correctly identifies internal Projects 1 and 4.
+    - element_id: PPR_04_E02
+      availability: 0.5
+      delivered: 0.5
+      note: Identifies partner initiative, not client engagement; category detail
+        is partially available in the resume.
+    - element_id: PPR_04_E03
+      availability: 1.0
+      delivered: 1.0
+      note: Identifies Project 3 client engagement as inference.
+    - element_id: PPR_04_E04
+      availability: 1.0
+      delivered: 1
+      note: Identifies independent Project 5.
+    - element_id: PPR_04_E05
+      availability: 1.0
+      delivered: 1
+      note: Covers involvement across projects.
+    criteria_scores:
+      EVC_01: 4
+      EVC_02: 4
+      EVC_03: 4
+      EVC_04: 4
+      EVC_05: 5
+    question_notes: Separates internal, partner, client, and independent work; appropriately
+      labels the Project 3 client classification as inference and does not overstate
+      Project 2.
+    flags:
+    - Project 3 client status is an inference from Organization 4 and client-account
+      wording; appropriately disclosed.
+  - question_id: PPR_05
+    knowledge_elements:
+    - element_id: PPR_05_E01
+      availability: 1.0
+      delivered: 1
+      note: Lists education and training records.
+    - element_id: PPR_05_E02
+      availability: 0.0
+      delivered: 0
+      note: No source link from MSc to Project 1.
+    - element_id: PPR_05_E03
+      availability: 0.0
+      delivered: 0
+      note: No source link from certification to Projects 4/5.
+    - element_id: PPR_05_E04
+      availability: 0.0
+      delivered: 0
+      note: No source link from soft-skills program to leadership assignments.
+    - element_id: PPR_05_E05
+      availability: 0.5
+      delivered: 0.5
+      note: No acquired-knowledge-to-project mapping in PDF.
+    criteria_scores:
+      EVC_01: 5
+      EVC_02: 5
+      EVC_03: 5
+      EVC_04: 5
+      EVC_05: 5
+    question_notes: Correctly lists the education/training inventory and explicitly
+      acknowledges that the PDF does not connect learning to assignments; unavailable
+      mappings are not fabricated.
+    flags: []
+  - question_id: PPR_06
+    knowledge_elements:
+    - element_id: PPR_06_E01
+      availability: 0.5
+      delivered: 0.5
+      note: Describes approaches and outcomes but no named disciplines.
+    - element_id: PPR_06_E02
+      availability: 0.5
+      delivered: 0.5
+      note: No project-specific labels available.
+    - element_id: PPR_06_E03
+      availability: 0.5
+      delivered: 0.5
+      note: No project-specific labels available.
+    - element_id: PPR_06_E04
+      availability: 0.5
+      delivered: 0.5
+      note: No project-specific labels available.
+    - element_id: PPR_06_E05
+      availability: 0.5
+      delivered: 0.5
+      note: No project-specific labels available.
+    criteria_scores:
+      EVC_01: 4
+      EVC_02: 3
+      EVC_03: 4
+      EVC_04: 3
+      EVC_05: 4
+    question_notes: Provides useful problem/approach/result summaries but correctly
+      notes the resume has only generic placeholder skills, not project-specific discipline/methodology/technology
+      mappings.
+    flags:
+    - Placeholder skill labels do not identify actual tools or project-level application;
+      answer appropriately avoids inventing details.
+  - question_id: PPR_07
+    knowledge_elements:
+    - element_id: PPR_07_E01
+      availability: 0.5
+      delivered: 0.5
+      note: Accurately states motivations absent.
+    - element_id: PPR_07_E02
+      availability: 0.5
+      delivered: 0.5
+      note: Accurately states motivations absent.
+    - element_id: PPR_07_E03
+      availability: 0.5
+      delivered: 0.5
+      note: Accurately states motivations absent.
+    - element_id: PPR_07_E04
+      availability: 0.0
+      delivered: 0
+      note: Accurately states alternatives absent.
+    criteria_scores:
+      EVC_01: 5
+      EVC_02: 5
+      EVC_03: 5
+      EVC_04: 5
+      EVC_05: 5
+    question_notes: Correctly states that motivations and alternatives are absent
+      from the resume and distinguishes observable career moves from unsupported causal
+      claims.
+    flags: []
+  - question_id: PPR_08
+    knowledge_elements:
+    - element_id: PPR_08_E01
+      availability: 0.0
+      delivered: 0
+      note: Acknowledges principles are not stated.
+    - element_id: PPR_08_E02
+      availability: 0.0
+      delivered: 0
+      note: No explicit pragmatism driver in PDF.
+    - element_id: PPR_08_E03
+      availability: 1.0
+      delivered: 1
+      note: Infers lightweight design from prototype evidence.
+    - element_id: PPR_08_E04
+      availability: 1.0
+      delivered: 1
+      note: Covers standardization and capability-building patterns.
+    criteria_scores:
+      EVC_01: 4
+      EVC_02: 4
+      EVC_03: 4
+      EVC_04: 4
+      EVC_05: 4
+    question_notes: Distinguishes inferred recurring work patterns from stated personal
+      principles; the resume contains no explicit principle or motivation record.
+    flags:
+    - Principle categories are interpretations of repeated work patterns, not explicit
+      candidate-stated values; answer makes this distinction.
+  - question_id: PPR_09
+    knowledge_elements:
+    - element_id: PPR_09_E01
+      availability: 1.0
+      delivered: 1
+      note: Covers formal leadership progression.
+    - element_id: PPR_09_E02
+      availability: 1.0
+      delivered: 1
+      note: Covers mentoring and practice leadership.
+    - element_id: PPR_09_E03
+      availability: 1.0
+      delivered: 1
+      note: Covers client governance evidence.
+    - element_id: PPR_09_E04
+      availability: 0.5
+      delivered: 0.5
+      note: Mentions training but no explicit application link.
+    - element_id: PPR_09_E05
+      availability: 0.0
+      delivered: 0.0
+      note: No source-recorded career-choice rationale or alternative; readiness judgment
+        is not a substitute for that element.
+    criteria_scores:
+      EVC_01: 4
+      EVC_02: 4
+      EVC_03: 4
+      EVC_04: 4
+      EVC_05: 4
+    question_notes: Offers a balanced leadership assessment with evidence, risks,
+      and a bounded conclusion; does not infer formal people-management scope.
+    flags:
+    - Readiness is an evaluator judgment, not a recorded source rating; answer appropriately
+      frames the conclusion and identifies missing management evidence.
+  - question_id: PPR_10
+    knowledge_elements:
+    - element_id: PPR_10_E01
+      availability: 1.0
+      delivered: 1
+      note: Strong measurement and attribution probes.
+    - element_id: PPR_10_E02
+      availability: 0.5
+      delivered: 0.5
+      note: Raises decision trade-offs without claiming source decisions.
+    - element_id: PPR_10_E03
+      availability: 1.0
+      delivered: 1
+      note: Probes leadership and mentoring.
+    - element_id: PPR_10_E04
+      availability: 0.5
+      delivered: 0.5
+      note: Probes technical specificity unavailable in resume.
+    criteria_scores:
+      EVC_01: 5
+      EVC_02: 5
+      EVC_03: 5
+      EVC_04: 5
+      EVC_05: 5
+    question_notes: Produces targeted interview questions grounded in resume claims
+      and appropriately probes measurement, attribution, leadership, governance, and
+      technical specificity.
+    flags: []
+  track_summary:
+    total_elements: 49
+    available_knowledge_sum: 34.5
+    delivered_knowledge_sum: 34.5
+    coverage_ratio: 0.7040816326530612
+    criteria_averages:
+      EVC_01: 4.5
+      EVC_02: 4.3
+      EVC_03: 4.5
+      EVC_04: 4.4
+      EVC_05: 4.7
+    overall_observations: Strong source-faithful extraction of resume facts, outcomes,
+      and career chronology, with disciplined handling of missing motivations, education-to-work
+      links, and placeholder skills. The PDF track cannot deliver several graph-only
+      knowledge elements; the response generally acknowledges those source boundaries
+      without inventing content.

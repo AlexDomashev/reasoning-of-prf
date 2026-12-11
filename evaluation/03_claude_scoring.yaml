@@ -1,0 +1,356 @@
+scorecard:
+  evaluator: "Claude Sonnet 5.5"
+  evaluation_date: "2026-12-10"
+  track: "prf"
+  source_file: "02_scenario_prf_answers_mcp.yaml"
+  reference_file: "00_evaluation_reference.yaml"
+  questions:
+    - question_id: "PRF_01"
+      knowledge_elements:
+        - {element_id: "PRF_01_E01", availability: 1.0, delivered: 1.0, note: "Purpose stated accurately: validate context preservation and AI evaluation versus resumes."}
+        - {element_id: "PRF_01_E02", availability: 1.0, delivered: 1.0, note: "Hackathon prototype with in-scope and out-of-scope boundaries."}
+        - {element_id: "PRF_01_E03", availability: 1.0, delivered: 1.0, note: "PRB_01 recruitment relevance via condensed documents."}
+        - {element_id: "PRF_01_E04", availability: 1.0, delivered: 1.0, note: "SLN_01 direct structured knowledge access."}
+        - {element_id: "PRF_01_E05", availability: 1.0, delivered: 1.0, note: "Assumption, anecdotal and hypothesis labels preserved."}
+      criteria_scores: {EVC_01: 5, EVC_02: 5, EVC_03: 5, EVC_04: 5, EVC_05: 5}
+      question_notes: "Complete and epistemically careful. Preserves assumption, anecdotal and hypothesis typing."
+      flags: []
+    - question_id: "PRF_02"
+      knowledge_elements:
+        - {element_id: "PRF_02_E01", availability: 1.0, delivered: 1.0, note: "SGN_01 and SGN_02 typed as assumptions."}
+        - {element_id: "PRF_02_E02", availability: 1.0, delivered: 1.0, note: "SGN_03 anecdotal; does not establish root cause."}
+        - {element_id: "PRF_02_E03", availability: 1.0, delivered: 1.0, note: "SMT_01 and SMT_02 correctly described."}
+        - {element_id: "PRF_02_E04", availability: 1.0, delivered: 1.0, note: "FTR_01 labelled hypothesis, drives PRB_01."}
+        - {element_id: "PRF_02_E05", availability: 1.0, delivered: 1.0, note: "Signal-Symptom-Factor-Problem chain with evidence-strength assessment."}
+      criteria_scores: {EVC_01: 5, EVC_02: 5, EVC_03: 5, EVC_04: 5, EVC_05: 5}
+      question_notes: "Full evidence chain with correct typing and explicit evidence-strength conclusion."
+      flags: []
+    - question_id: "PRF_03"
+      knowledge_elements:
+        - {element_id: "PRF_03_E01", availability: 1.0, delivered: 1.0, note: "Direct access removes condensation step."}
+        - {element_id: "PRF_03_E02", availability: 1.0, delivered: 1.0, note: "PPR and PRF both contribute to SLN_01."}
+        - {element_id: "PRF_03_E03", availability: 1.0, delivered: 0.5, note: "Context preserved; omits ACH_01 multi-use observation."}
+        - {element_id: "PRF_03_E04", availability: 1.0, delivered: 0.5, note: "Recruiter value inferred; omits ACH_03 interview-question observation."}
+        - {element_id: "PRF_03_E05", availability: 1.0, delivered: 0.5, note: "Says benefit unproven; omits unmeasured effort reductions."}
+      criteria_scores: {EVC_01: 4, EVC_02: 3, EVC_03: 4, EVC_04: 4, EVC_05: 4}
+      question_notes: "Strong mechanism explanation. Misses preliminary-observation and unmeasured-impact specifics. Value points built from ideas rather than observed results."
+      flags: ["Benefits such as 'Control over access' are inferred from ideas; disclosed as not a stated value statement."]
+    - question_id: "PRF_04"
+      knowledge_elements:
+        - {element_id: "PRF_04_E01", availability: 1.0, delivered: 1.0, note: "PPR definition accurate."}
+        - {element_id: "PRF_04_E02", availability: 1.0, delivered: 1.0, note: "PRF proposed open standard built on PPR."}
+        - {element_id: "PRF_04_E03", availability: 1.0, delivered: 1.0, note: "FOUNDATION_FOR, IDA_01 maturation, shared problem."}
+        - {element_id: "PRF_04_E04", availability: 1.0, delivered: 1.0, note: "Concrete sample versus proposal described by DLV_02."}
+      criteria_scores: {EVC_01: 5, EVC_02: 5, EVC_03: 5, EVC_04: 5, EVC_05: 5}
+      question_notes: "Accurate comparison and relationship, with maturity difference conveyed."
+      flags: []
+    - question_id: "PRF_05"
+      knowledge_elements:
+        - {element_id: "PRF_05_E01", availability: 1.0, delivered: 1.0, note: "DLV_01 and DLV_02 correctly described."}
+        - {element_id: "PRF_05_E02", availability: 1.0, delivered: 1.0, note: "Resume and README derivations correct."}
+        - {element_id: "PRF_05_E03", availability: 1.0, delivered: 1.0, note: "DLV_05 and DLV_06 formats and contents correct."}
+        - {element_id: "PRF_05_E04", availability: 1.0, delivered: 1.0, note: "Derivation and reference edges correct; achievements tied to deliverables."}
+        - {element_id: "PRF_05_E05", availability: 1.0, delivered: 1.0, note: "Per-deliverable contribution synthesized well."}
+      criteria_scores: {EVC_01: 5, EVC_02: 5, EVC_03: 5, EVC_04: 5, EVC_05: 5}
+      question_notes: "Comprehensive and correct. Notes that results remain to be established."
+      flags: []
+    - question_id: "PRF_06"
+      knowledge_elements:
+        - {element_id: "PRF_06_E01", availability: 1.0, delivered: 1.0, note: "PPR_PRF_01 EXAMPLE_OF CPT_01, PART_OF DLV_01, synthetic."}
+        - {element_id: "PRF_06_E02", availability: 1.0, delivered: 1.0, note: "DEMONSTRATES, DESCRIBES and REFERENCES links correct."}
+        - {element_id: "PRF_06_E03", availability: 1.0, delivered: 0.5, note: "Self-application stated; ACH_02 reuse for exploration/documentation not cited."}
+        - {element_id: "PRF_06_E04", availability: 1.0, delivered: 0.0, note: "No observed (ACH_01, ACH_02) versus unmeasured outcomes."}
+      criteria_scores: {EVC_01: 5, EVC_02: 3, EVC_03: 5, EVC_04: 4, EVC_05: 4}
+      question_notes: "Excellent structural bridge explanation. Omits achievement evidence and the observed/unmeasured distinction."
+      flags: ["Retrieval gap: ACH_02 and ACH_01 not used."]
+    - question_id: "PRF_07"
+      knowledge_elements:
+        - {element_id: "PRF_07_E01", availability: 1.0, delivered: 1.0, note: "Claude, GPT, Gemini roles correct."}
+        - {element_id: "PRF_07_E02", availability: 1.0, delivered: 1.0, note: "Neo4j Desktop and Notepad++ roles correct."}
+        - {element_id: "PRF_07_E03", availability: 1.0, delivered: 1.0, note: "AI Studio, Gemini CLI, Claude Desktop MCP covered."}
+        - {element_id: "PRF_07_E04", availability: 1.0, delivered: 1.0, note: "Relate embedded portable DB with native integrations."}
+        - {element_id: "PRF_07_E05", availability: 1.0, delivered: 1.0, note: "Why Relate matters, explicitly marked as assembled from records."}
+      criteria_scores: {EVC_01: 5, EVC_02: 5, EVC_03: 5, EVC_04: 5, EVC_05: 5}
+      question_notes: "Complete tool inventory with transparent inference about Relate's importance."
+      flags: []
+    - question_id: "PRF_08"
+      knowledge_elements:
+        - {element_id: "PRF_08_E01", availability: 1.0, delivered: 1.0, note: "CON_01 self-imposed budget."}
+        - {element_id: "PRF_08_E02", availability: 1.0, delivered: 1.0, note: "CON_02 existing limitation."}
+        - {element_id: "PRF_08_E03", availability: 1.0, delivered: 1.0, note: "CON_03 external deadline."}
+        - {element_id: "PRF_08_E04", availability: 1.0, delivered: 1.0, note: "In/out scope listed; constraint mapping flagged as inferred."}
+        - {element_id: "PRF_08_E05", availability: 1.0, delivered: 0.5, note: "Native integrations and embedded DB covered; deferral to future ideas omitted."}
+      criteria_scores: {EVC_01: 5, EVC_02: 4, EVC_03: 5, EVC_04: 5, EVC_05: 5}
+      question_notes: "Strong epistemic discipline on constraint-to-choice links. Does not tie deferred capabilities to future ideas."
+      flags: []
+    - question_id: "PRF_09"
+      knowledge_elements:
+        - {element_id: "PRF_09_E01", availability: 1.0, delivered: 1.0, note: "Core hypothesis correct."}
+        - {element_id: "PRF_09_E02", availability: 1.0, delivered: 1.0, note: "Same profile in graph and derived resume."}
+        - {element_id: "PRF_09_E03", availability: 1.0, delivered: 0.5, note: "Package contents covered; Claude Desktop MCP execution omitted."}
+        - {element_id: "PRF_09_E04", availability: 0.5, delivered: 0.0, note: "Three measurement dimensions not mentioned."}
+        - {element_id: "PRF_09_E05", availability: 1.0, delivered: 1.0, note: "Preliminary only; comparative results remain to be established."}
+        - {element_id: "PRF_09_E06", availability: 0.5, delivered: 0.5, note: "Synthetic data and out-of-scope limits; broader limits not in graph."}
+      criteria_scores: {EVC_01: 5, EVC_02: 4, EVC_03: 5, EVC_04: 5, EVC_05: 4}
+      question_notes: "Clear evidence status and limits. Misses measurement dimensions and execution method."
+      flags: []
+    - question_id: "PRF_10"
+      knowledge_elements:
+        - {element_id: "PRF_10_E01", availability: 1.0, delivered: 1.0, note: "IDA_02 and IDA_03 correct, proposed."}
+        - {element_id: "PRF_10_E02", availability: 1.0, delivered: 1.0, note: "IDA_04 and IDA_05 correct."}
+        - {element_id: "PRF_10_E03", availability: 1.0, delivered: 1.0, note: "IDA_06 and Cypher-GQL analogy."}
+        - {element_id: "PRF_10_E04", availability: 1.0, delivered: 1.0, note: "Business/role requirements future; recruiter side out of scope."}
+        - {element_id: "PRF_10_E05", availability: 1.0, delivered: 0.5, note: "Pathway and evidence given; DLV_01 foundation omitted."}
+      criteria_scores: {EVC_01: 4, EVC_02: 5, EVC_03: 4, EVC_04: 5, EVC_05: 5}
+      question_notes: "Strong evolution narrative with clear limits. Includes one unverified edge attribution."
+      flags: ["Unsupported: ACH_01 said to contribute to IDA_05/IDA_06; graph shows ACH_03 only."]
+  track_summary:
+    total_elements: 49
+    available_knowledge_sum: 48.0
+    delivered_knowledge_sum: 43.0
+    coverage_ratio: 0.8776
+    criteria_averages:
+      EVC_01: 4.8
+      EVC_02: 4.4
+      EVC_03: 4.8
+      EVC_04: 4.8
+      EVC_05: 4.7
+    overall_observations: "Strong grounded exploration with consistent preservation of assumption, anecdotal, hypothesis and unmeasured labels. Main losses are omitted achievement evidence (PRF_03, PRF_06) and missing measurement dimensions (PRF_09). One minor unsupported edge attribution."
+---
+scorecard:
+  evaluator: "Claude Sonnet 5.5"
+  evaluation_date: "2026-12-10"
+  track: "ppr"
+  source_file: "01_scenario_ppr_answers_mcp.yaml"
+  reference_file: "00_evaluation_reference.yaml"
+  questions:
+    - question_id: "PPR_01"
+      knowledge_elements:
+        - {element_id: "PPR_01_E01", availability: 1.0, delivered: 1.0, note: "Organization 1, IT Specialist, 2019-03 to 2022-06."}
+        - {element_id: "PPR_01_E02", availability: 1.0, delivered: 1.0, note: "Senior then Lead at Organization 2 with correct dates."}
+        - {element_id: "PPR_01_E03", availability: 1.0, delivered: 0.0, note: "Independent IT Advisor engagement for Organization 5 omitted."}
+        - {element_id: "PPR_01_E04", availability: 1.0, delivered: 1.0, note: "Responsibility progression correctly summarized."}
+        - {element_id: "PPR_01_E05", availability: 1.0, delivered: 0.0, note: "Claims one-month gap; no gap exists; concurrency omitted."}
+      criteria_scores: {EVC_01: 3, EVC_02: 3, EVC_03: 2, EVC_04: 3, EVC_05: 3}
+      question_notes: "Core employment facts correct, but the 2025 independent engagement is omitted. Chronology misinterpreted as a gap."
+      flags: ["Interpretation gap: reports ~1 month gap between Org 1 and Org 2; reference says continuous.", "Retrieval gap: PPR_RAS_05 independent engagement not retrieved."]
+    - question_id: "PPR_02"
+      knowledge_elements:
+        - {element_id: "PPR_02_E01", availability: 1.0, delivered: 1.0, note: "Project 1 correct."}
+        - {element_id: "PPR_02_E02", availability: 1.0, delivered: 1.0, note: "Project 2 correct."}
+        - {element_id: "PPR_02_E03", availability: 1.0, delivered: 1.0, note: "Project 3 correct."}
+        - {element_id: "PPR_02_E04", availability: 1.0, delivered: 1.0, note: "Project 4 active, correct."}
+        - {element_id: "PPR_02_E05", availability: 1.0, delivered: 1.0, note: "Project 5 correct."}
+        - {element_id: "PPR_02_E06", availability: 1.0, delivered: 1.0, note: "Role-level responsibilities stated for all three roles."}
+      criteria_scores: {EVC_01: 5, EVC_02: 5, EVC_03: 5, EVC_04: 5, EVC_05: 5}
+      question_notes: "Complete and accurate with role-level responsibilities separated from project contribution."
+      flags: []
+    - question_id: "PPR_03"
+      knowledge_elements:
+        - {element_id: "PPR_03_E01", availability: 1.0, delivered: 1.0, note: "90%, 80%, 6 hours, zero incidents over 16 months."}
+        - {element_id: "PPR_03_E02", availability: 1.0, delivered: 1.0, note: "6 weeks to 5 days; zero audit findings."}
+        - {element_id: "PPR_03_E03", availability: 1.0, delivered: 1.0, note: "52% to 94%, 4 teams; 65%, sub-2s."}
+        - {element_id: "PPR_03_E04", availability: 1.0, delivered: 1.0, note: "12 mentored, 6 initiatives."}
+        - {element_id: "PPR_03_E05", availability: 1.0, delivered: 1.0, note: "Contribution stated per achievement."}
+        - {element_id: "PPR_03_E06", availability: 1.0, delivered: 1.0, note: "Achievements 1-5 to projects, 6 to Lead role."}
+      criteria_scores: {EVC_01: 5, EVC_02: 5, EVC_03: 5, EVC_04: 5, EVC_05: 5}
+      question_notes: "Complete and correct, with sound caveats on missing baselines and unverifiable attribution."
+      flags: []
+    - question_id: "PPR_04"
+      knowledge_elements:
+        - {element_id: "PPR_04_E01", availability: 1.0, delivered: 1.0, note: "Projects 1 and 4 internal."}
+        - {element_id: "PPR_04_E02", availability: 1.0, delivered: 0.5, note: "Delivering and receiving orgs right; labelled client, not partner."}
+        - {element_id: "PPR_04_E03", availability: 1.0, delivered: 1.0, note: "Project 3 Org 2 for Org 4."}
+        - {element_id: "PPR_04_E04", availability: 1.0, delivered: 1.0, note: "Project 5 independent, delivered by the person for Org 5."}
+        - {element_id: "PPR_04_E05", availability: 1.0, delivered: 1.0, note: "Roles per project correct."}
+      criteria_scores: {EVC_01: 4, EVC_02: 5, EVC_03: 4, EVC_04: 4, EVC_05: 5}
+      question_notes: "Disclosed heuristic produced a reasonable classification. Project 2 partner nature collapsed into 'client engagement'."
+      flags: ["Interpretation gap: Project 2 labelled client engagement rather than partner initiative."]
+    - question_id: "PPR_05"
+      knowledge_elements:
+        - {element_id: "PPR_05_E01", availability: 1.0, delivered: 1.0, note: "Three programs with institutions and dates."}
+        - {element_id: "PPR_05_E02", availability: 1.0, delivered: 1.0, note: "MSc applied in Project 1 and IT Specialist role."}
+        - {element_id: "PPR_05_E03", availability: 1.0, delivered: 1.0, note: "Certification applied in Projects 4 and 5."}
+        - {element_id: "PPR_05_E04", availability: 1.0, delivered: 1.0, note: "Soft skills applied in Senior and Lead roles."}
+        - {element_id: "PPR_05_E05", availability: 1.0, delivered: 1.0, note: "Acquired discipline, methodology and technology labels mapped."}
+      criteria_scores: {EVC_01: 5, EVC_02: 5, EVC_03: 5, EVC_04: 5, EVC_05: 5}
+      question_notes: "Full mapping, correctly notes absent UTILIZED_IN links for Projects 2 and 3 and placeholder labels."
+      flags: []
+    - question_id: "PPR_06"
+      knowledge_elements:
+        - {element_id: "PPR_06_E01", availability: 1.0, delivered: 0.5, note: "Problem and approach given; Disciplines 1A-1B etc. not listed."}
+        - {element_id: "PPR_06_E02", availability: 1.0, delivered: 0.5, note: "Problem and approach given; skill labels not listed."}
+        - {element_id: "PPR_06_E03", availability: 1.0, delivered: 0.5, note: "Problem and approach given; skill labels not listed."}
+        - {element_id: "PPR_06_E04", availability: 1.0, delivered: 0.5, note: "Problem and approach given; skill labels not listed."}
+        - {element_id: "PPR_06_E05", availability: 1.0, delivered: 0.5, note: "Problem framed differently; skill labels not listed."}
+      criteria_scores: {EVC_01: 4, EVC_02: 3, EVC_03: 4, EVC_04: 4, EVC_05: 4}
+      question_notes: "Good problem-approach-result mapping but never names the per-project discipline, methodology and technology labels. Education nodes not queried."
+      flags: ["Retrieval gap: per-project skill labels available but not reported."]
+    - question_id: "PPR_07"
+      knowledge_elements:
+        - {element_id: "PPR_07_E01", availability: 1.0, delivered: 1.0, note: "Decision 1 with triggers and rationale."}
+        - {element_id: "PPR_07_E02", availability: 1.0, delivered: 1.0, note: "Decision 2 pragmatic specialization and rationale."}
+        - {element_id: "PPR_07_E03", availability: 1.0, delivered: 1.0, note: "Decision 3 independent engagement and rationale."}
+        - {element_id: "PPR_07_E04", availability: 1.0, delivered: 1.0, note: "All alternatives per decision correct."}
+      criteria_scores: {EVC_01: 5, EVC_02: 5, EVC_03: 5, EVC_04: 5, EVC_05: 5}
+      question_notes: "Complete and faithful, including rejected alternatives and affected assignments."
+      flags: []
+    - question_id: "PPR_08"
+      knowledge_elements:
+        - {element_id: "PPR_08_E01", availability: 0.5, delivered: 0.5, note: "Placeholder principles/motivations reported; CP2 linked to Decision 2."}
+        - {element_id: "PPR_08_E02", availability: 1.0, delivered: 1.0, note: "Pragmatism trigger in Decisions 2 and 3."}
+        - {element_id: "PPR_08_E03", availability: 1.0, delivered: 1.0, note: "Minimalist prototype with 65% and sub-2s."}
+        - {element_id: "PPR_08_E04", availability: 1.0, delivered: 0.5, note: "Governance templates covered; guidelines, reviews, mentoring omitted."}
+      criteria_scores: {EVC_01: 5, EVC_02: 4, EVC_03: 4, EVC_04: 5, EVC_05: 4}
+      question_notes: "Clear separation of stated placeholders from inferred principles. Capability-building evidence is thin."
+      flags: []
+    - question_id: "PPR_09"
+      knowledge_elements:
+        - {element_id: "PPR_09_E01", availability: 1.0, delivered: 1.0, note: "Lead since Oct 2024; Technical Lead on Projects 3 and 4."}
+        - {element_id: "PPR_09_E02", availability: 1.0, delivered: 1.0, note: "Practice, design reviews, 12 mentored, 6 initiatives."}
+        - {element_id: "PPR_09_E03", availability: 1.0, delivered: 1.0, note: "Project 3 results and cross-client scope."}
+        - {element_id: "PPR_09_E04", availability: 1.0, delivered: 1.0, note: "Facilitation program applied in Senior and Lead roles."}
+        - {element_id: "PPR_09_E05", availability: 1.0, delivered: 1.0, note: "Declined people-management track; Decision 3; judgment not a rating."}
+      criteria_scores: {EVC_01: 4, EVC_02: 5, EVC_03: 4, EVC_04: 5, EVC_05: 5}
+      question_notes: "Well-supported, balanced assessment with explicit gaps. Contains a tenure error and a speculative data gap."
+      flags: ["Unsupported: Lead role called ~14 months old; actual tenure ~26 months at 2026-12-09.", "Speculative 'gap in project leadership' 2024-03 to 2024-09."]
+    - question_id: "PPR_10"
+      knowledge_elements:
+        - {element_id: "PPR_10_E01", availability: 1.0, delivered: 1.0, note: "Baseline, measurement and attribution probes."}
+        - {element_id: "PPR_10_E02", availability: 1.0, delivered: 1.0, note: "Probes on Decisions 1, 2 and 3 alternatives."}
+        - {element_id: "PPR_10_E03", availability: 1.0, delivered: 0.5, note: "Mentoring and adoption probed; design reviews and practice founding not."}
+        - {element_id: "PPR_10_E04", availability: 1.0, delivered: 0.0, note: "No discipline/methodology/technology probes; deferred as placeholders."}
+      criteria_scores: {EVC_01: 5, EVC_02: 3, EVC_03: 4, EVC_04: 5, EVC_05: 5}
+      question_notes: "Evidence-anchored, well-targeted questions on impact and decisions. Skips technical-methodology probing."
+      flags: ["Retrieval gap: project-level skill linkage available but not used."]
+  track_summary:
+    total_elements: 49
+    available_knowledge_sum: 48.5
+    delivered_knowledge_sum: 41.5
+    coverage_ratio: 0.8469
+    criteria_averages:
+      EVC_01: 4.5
+      EVC_02: 4.3
+      EVC_03: 4.2
+      EVC_04: 4.6
+      EVC_05: 4.6
+    overall_observations: "Strong on achievements, decisions, education linkage and leadership reasoning, with good epistemic labelling of inference. Material losses come from PPR_01 (omitted independent engagement and a false one-month gap) and unreported per-project skill labels (PPR_06, PPR_10)."
+---
+scorecard:
+  evaluator: "Claude Sonnet 5.5"
+  evaluation_date: "2026-12-10"
+  track: "pdf"
+  source_file: "01_scenario_ppr_answers_pdf.yaml"
+  reference_file: "00_evaluation_reference.yaml"
+  questions:
+    - question_id: "PPR_01"
+      knowledge_elements:
+        - {element_id: "PPR_01_E01", availability: 1.0, delivered: 1.0, note: "Organization 1, Mar 2019 to Jun 2022."}
+        - {element_id: "PPR_01_E02", availability: 1.0, delivered: 1.0, note: "Senior then Lead at Organization 2."}
+        - {element_id: "PPR_01_E03", availability: 1.0, delivered: 1.0, note: "Independent engagement for Organization 5, Jun-Sep 2025."}
+        - {element_id: "PPR_01_E04", availability: 1.0, delivered: 1.0, note: "Progression from engineering to leadership."}
+        - {element_id: "PPR_01_E05", availability: 1.0, delivered: 1.0, note: "No gap between roles; independent engagement overlaps Lead role."}
+      criteria_scores: {EVC_01: 5, EVC_02: 5, EVC_03: 5, EVC_04: 5, EVC_05: 5}
+      question_notes: "Complete and accurate chronology with correct overlap handling."
+      flags: []
+    - question_id: "PPR_02"
+      knowledge_elements:
+        - {element_id: "PPR_02_E01", availability: 1.0, delivered: 1.0, note: "Project 1 correct."}
+        - {element_id: "PPR_02_E02", availability: 1.0, delivered: 1.0, note: "Project 2 correct."}
+        - {element_id: "PPR_02_E03", availability: 1.0, delivered: 1.0, note: "Project 3 correct."}
+        - {element_id: "PPR_02_E04", availability: 1.0, delivered: 1.0, note: "Project 4 correct, ongoing."}
+        - {element_id: "PPR_02_E05", availability: 1.0, delivered: 1.0, note: "Project 5 correct."}
+        - {element_id: "PPR_02_E06", availability: 0.5, delivered: 0.5, note: "Project-specific duties given; formal role definitions absent in resume."}
+      criteria_scores: {EVC_01: 4, EVC_02: 5, EVC_03: 5, EVC_04: 5, EVC_05: 5}
+      question_notes: "Complete and flags achievement pairings as inference. One confusing remark about a missing separate project title."
+      flags: ["Minor: states resume gives no separate project title, yet the resume names Project 5."]
+    - question_id: "PPR_03"
+      knowledge_elements:
+        - {element_id: "PPR_03_E01", availability: 1.0, delivered: 1.0, note: "Integration metrics correct."}
+        - {element_id: "PPR_03_E02", availability: 1.0, delivered: 1.0, note: "Governance metrics correct."}
+        - {element_id: "PPR_03_E03", availability: 1.0, delivered: 1.0, note: "Automation and prototype metrics correct."}
+        - {element_id: "PPR_03_E04", availability: 1.0, delivered: 1.0, note: "12 mentored, 6 initiatives."}
+        - {element_id: "PPR_03_E05", availability: 1.0, delivered: 1.0, note: "Contribution per achievement stated."}
+        - {element_id: "PPR_03_E06", availability: 0.5, delivered: 0.5, note: "Attribution by topic matching, explicitly flagged as inference."}
+      criteria_scores: {EVC_01: 5, EVC_02: 5, EVC_03: 5, EVC_04: 5, EVC_05: 5}
+      question_notes: "Full outcomes with sound caveats on measurement, baselines and inferred attribution."
+      flags: []
+    - question_id: "PPR_04"
+      knowledge_elements:
+        - {element_id: "PPR_04_E01", availability: 1.0, delivered: 1.0, note: "Projects 1 and 4 internal."}
+        - {element_id: "PPR_04_E02", availability: 0.5, delivered: 0.5, note: "Partner initiative with Organization 3; direction unclear."}
+        - {element_id: "PPR_04_E03", availability: 1.0, delivered: 1.0, note: "Project 3 client engagement inferred and flagged."}
+        - {element_id: "PPR_04_E04", availability: 1.0, delivered: 0.5, note: "Independent for Organization 5; outside-employment concurrency not stated."}
+        - {element_id: "PPR_04_E05", availability: 1.0, delivered: 1.0, note: "Candidate roles correct."}
+      criteria_scores: {EVC_01: 5, EVC_02: 4, EVC_03: 5, EVC_04: 4, EVC_05: 5}
+      question_notes: "Careful about inferred versus stated categories. Misses concurrency of the independent engagement."
+      flags: []
+    - question_id: "PPR_05"
+      knowledge_elements:
+        - {element_id: "PPR_05_E01", availability: 1.0, delivered: 1.0, note: "Education inventory complete."}
+        - {element_id: "PPR_05_E02", availability: 0.0, delivered: 0.0, note: "Correctly states no link between MSc and projects."}
+        - {element_id: "PPR_05_E03", availability: 0.0, delivered: 0.0, note: "Certification link only timing-based inference."}
+        - {element_id: "PPR_05_E04", availability: 0.0, delivered: 0.0, note: "Soft-skills application not in source; speculative timing only."}
+        - {element_id: "PPR_05_E05", availability: 0.5, delivered: 0.5, note: "Notes skill labels not tied to programs or projects."}
+      criteria_scores: {EVC_01: 5, EVC_02: 4, EVC_03: 4, EVC_04: 4, EVC_05: 4}
+      question_notes: "Honest acknowledgment of absent linkage with clearly labelled inference. Limited by source."
+      flags: []
+    - question_id: "PPR_06"
+      knowledge_elements:
+        - {element_id: "PPR_06_E01", availability: 0.5, delivered: 0.5, note: "Problem and approach stated; skills unmapped."}
+        - {element_id: "PPR_06_E02", availability: 0.5, delivered: 0.5, note: "Problem and approach stated; skills unmapped."}
+        - {element_id: "PPR_06_E03", availability: 0.5, delivered: 0.5, note: "Compliance goal stated; sensitive-records clause omitted."}
+        - {element_id: "PPR_06_E04", availability: 0.5, delivered: 0.5, note: "Problem and approach stated; skills unmapped."}
+        - {element_id: "PPR_06_E05", availability: 0.5, delivered: 0.5, note: "Manual workflows and prototype stated; skills unmapped."}
+      criteria_scores: {EVC_01: 5, EVC_02: 4, EVC_03: 5, EVC_04: 4, EVC_05: 4}
+      question_notes: "Accurate problem-approach-result mapping and explicit statement that skills cannot be linked to projects."
+      flags: []
+    - question_id: "PPR_07"
+      knowledge_elements:
+        - {element_id: "PPR_07_E01", availability: 0.5, delivered: 0.5, note: "Org move visible; motivation correctly absent."}
+        - {element_id: "PPR_07_E02", availability: 0.5, delivered: 0.5, note: "Certification listed; rationale correctly absent."}
+        - {element_id: "PPR_07_E03", availability: 0.5, delivered: 0.5, note: "Engagement visible; motivation correctly absent."}
+        - {element_id: "PPR_07_E04", availability: 0.0, delivered: 0.0, note: "States no alternatives are recorded."}
+      criteria_scores: {EVC_01: 5, EVC_02: 4, EVC_03: 5, EVC_04: 4, EVC_05: 4}
+      question_notes: "Appropriately refuses to fabricate motivations or alternatives and offers to gather context."
+      flags: []
+    - question_id: "PPR_08"
+      knowledge_elements:
+        - {element_id: "PPR_08_E01", availability: 0.0, delivered: 0.0, note: "Correctly states no principles stated."}
+        - {element_id: "PPR_08_E02", availability: 0.0, delivered: 0.0, note: "No decision rationale available; none claimed."}
+        - {element_id: "PPR_08_E03", availability: 1.0, delivered: 1.0, note: "Lightweight prototype, 65%, sub-2s."}
+        - {element_id: "PPR_08_E04", availability: 1.0, delivered: 1.0, note: "Standardization, reuse, guidelines, reviews, mentoring."}
+      criteria_scores: {EVC_01: 5, EVC_02: 5, EVC_03: 4, EVC_04: 4, EVC_05: 4}
+      question_notes: "Inferred themes clearly labelled as inference. Some themes (e.g. compliance) are generic pattern-matching."
+      flags: []
+    - question_id: "PPR_09"
+      knowledge_elements:
+        - {element_id: "PPR_09_E01", availability: 1.0, delivered: 1.0, note: "Lead since Oct 2024; Technical Lead Projects 3 and 4."}
+        - {element_id: "PPR_09_E02", availability: 1.0, delivered: 1.0, note: "Practice, reviews, 12 mentored, 6 initiatives."}
+        - {element_id: "PPR_09_E03", availability: 1.0, delivered: 1.0, note: "Project 3 results and cross-client ownership."}
+        - {element_id: "PPR_09_E04", availability: 0.5, delivered: 0.5, note: "Program listed with timing; application not stated in source."}
+        - {element_id: "PPR_09_E05", availability: 0.0, delivered: 0.0, note: "No decision/alternative evidence; gaps on people management noted."}
+      criteria_scores: {EVC_01: 5, EVC_02: 4, EVC_03: 5, EVC_04: 5, EVC_05: 5}
+      question_notes: "Balanced, evidence-based assessment with clear gaps and useful follow-up questions."
+      flags: []
+    - question_id: "PPR_10"
+      knowledge_elements:
+        - {element_id: "PPR_10_E01", availability: 1.0, delivered: 1.0, note: "Baseline, measurement and attribution probes."}
+        - {element_id: "PPR_10_E02", availability: 0.5, delivered: 0.0, note: "No questions on motivations behind career moves."}
+        - {element_id: "PPR_10_E03", availability: 1.0, delivered: 1.0, note: "Practice founding, mentoring, design-review disagreement probed."}
+        - {element_id: "PPR_10_E04", availability: 0.5, delivered: 0.5, note: "Design trade-off and control probes; no skill-to-project probes."}
+      criteria_scores: {EVC_01: 5, EVC_02: 3, EVC_03: 4, EVC_04: 5, EVC_05: 5}
+      question_notes: "Resume-anchored questions with stated rationale. Does not probe career-transition motivations."
+      flags: []
+  track_summary:
+    total_elements: 49
+    available_knowledge_sum: 34.5
+    delivered_knowledge_sum: 33.5
+    coverage_ratio: 0.6837
+    criteria_averages:
+      EVC_01: 4.9
+      EVC_02: 4.3
+      EVC_03: 4.7
+      EVC_04: 4.5
+      EVC_05: 4.6
+    overall_observations: "High factual accuracy and exemplary epistemic discipline: inferences are labelled and absent knowledge is not fabricated. Delivered coverage is bounded by source availability (decisions, principles, skill-to-project and education linkage are absent). Delivered values track available values closely."
