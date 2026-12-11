@@ -45,7 +45,7 @@ Knowledge is designed and maintained independently of its consumption mechanisms
 ## 3. What the Graphs Model
 
 * **PRF Proposal Graph (`relate/prf.rl`):** Contains both the project's end-to-end reasoning chain—connecting market signals, symptoms, root-cause hypothesis, core problem, proposed solution, foundational concepts, project scope and constraints, deliverables, validation achievements, utilized technologies, and future evolution opportunities—and the integrated synthetic PPR sample, enabling continuous exploration across project rationale and example profile data within a single AI session.
-* **Synthetic PPR Sample Graph (`relate/ppr.rl`):** Models a standalone synthetic IT specialist profile, structuring career history, domain expertise, career decisions, and measurable achievements as connected records rather than flat resume bullets. Inspect the PPR source script and conceptual model in [`cypher/02_ppr.cypher`](cypher/02_ppr.cypher) and [`docs/ppr_conceptual_model.md`](docs/ppr_conceptual_model.md).
+* **Synthetic PPR Sample Graph (`relate/ppr.rl`):** Models a standalone synthetic IT specialist profile, structuring career history, domain expertise, career decisions, and measurable achievements as connected records rather than flat resume bullets. Inspect the PPR source script and conceptual model in [`cypher/ppr.cypher`](cypher/ppr.cypher) and [`docs/ppr_conceptual_model.md`](docs/ppr_conceptual_model.md).
 
 ---
 
