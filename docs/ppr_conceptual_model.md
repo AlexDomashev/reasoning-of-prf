@@ -1,6 +1,6 @@
 # PPR Conceptual Model
 
-Early whiteboard conceptual model of the Personal Profile Record (PPR) captured prior to Cypher implementation. It intentionally remains broader than the locked synthetic prototype (`02_ppr.cypher`) to show both the implemented core and deferred evolution paths.
+Early whiteboard conceptual model of the Personal Profile Record (PPR) captured prior to Cypher implementation. It intentionally remains broader than the locked synthetic prototype (`ppr.cypher`) to show both the implemented core and deferred evolution paths.
 
 **Notation:** `(Entity) {properties}` · `(Source) -> relationship -> (Target)` · `//` deferred future evolution
 
@@ -21,7 +21,7 @@ Early whiteboard conceptual model of the Personal Profile Record (PPR) captured 
 (PositionAssignment) -> assigned as -> (Position)
 (PositionAssignment) -> transitioned to -> (PositionAssignment)
 
-(Project) {title, description, purpose, scope[], value[], d	isciplines[], methodologies[], technologies[]}
+(Project) {title, description, purpose, scope[], value[], disciplines[], methodologies[], technologies[]}
 (Role) {title, responsibilities[]}
 (RoleAssignment) {date_from, date_to, status, summary}
 (RoleAssignment) -> assigned as -> (Role)
