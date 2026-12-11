@@ -153,7 +153,7 @@ The prototype relied strictly on free or existing tools and subscriptions withou
 
 ```text
 .
-├── cypher/          # PPR source Cypher script (02_ppr.cypher) and development rules
+├── cypher/          # PPR source Cypher script (ppr.cypher) and development rules
 ├── demo/            # Demonstration artifacts and supporting media (DLV_05)
 ├── docs/            # Setup instructions, PPR conceptual model, and project documentation
 ├── evaluation/      # Comparative benchmark inputs, responses, and scorecards (DLV_06)
