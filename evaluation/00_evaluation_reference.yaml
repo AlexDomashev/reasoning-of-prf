@@ -1,0 +1,960 @@
+# Reasoning of PRF - Consolidated Expected Knowledge Reference (00_evaluation_reference.yaml)
+#
+# Consolidated from independent Claude and GPT drafts (Gemini excluded from validation governance).
+#
+# Conventions:
+# - availability: 1.0 fully available (explicit or reasonably derivable) | 0.5 partial | 0.0 unavailable.
+# - Knowledge basis prefixes: "Explicit." | "Supported inference." | "Mixed."
+# - Epistemic status (observed / assumption / anecdotal / hypothesis / anticipated / not yet measured)
+#   is explicitly preserved where typed in the source.
+# - PRF track: combined PRF + PPR Cypher source (prf.rl only; external methodology docs excluded).
+# - PPR track: standalone PPR_* subgraph of the same Cypher source.
+# - PDF track: PPR_Sample_Resume.pdf.
+# - Synthetic placeholders: structural links using generic labels (e.g., Discipline 1A) score 1.0
+#   when testing linkage; non-descriptive value fields (e.g., Core Principle 1) score 0.5 when
+#   substantive meaning is absent.
+
+reference:
+  prf:
+    - question_id: PRF_01
+      expected_knowledge:
+        - element_id: PRF_01_E01
+          description: "Project purpose: validate whether structured professional knowledge graphs preserve career context and improve AI evaluation compared with traditional resumes."
+          sources:
+            prf:
+              availability: 1.0
+              references: ["PRJ_01.purpose", "PRJ_01.description"]
+              rationale: "Explicit. Purpose states the validation goal; description frames the project as an open prototype demonstrating structured professional knowledge as an alternative to resumes."
+        - element_id: PRF_01_E02
+          description: "Prototype scope: an open proof-of-concept prototype built for the Relate by Neo4j Hackathon 2026 rather than a production product."
+          sources:
+            prf:
+              availability: 1.0
+              references: ["PRJ_01.contest", "PRJ_01.description", "PRJ_01.in_scope", "PRJ_01.out_of_scope"]
+              rationale: "Explicit for contest, prototype nature, and scope boundaries."
+        - element_id: PRF_01_E03
+          description: "Relevance to modern recruitment: AI capabilities in hiring are limited when candidate expertise and business requirements are exchanged as condensed static documents rather than structured knowledge."
+          sources:
+            prf:
+              availability: 1.0
+              references: ["PRB_01.statement", "PRB_01.title", "FTR_01 -[:DRIVES]-> PRB_01"]
+              rationale: "Explicit. Problem statement ties recruitment relevance to AI evaluation over condensed documents."
+        - element_id: PRF_01_E04
+          description: "Proposed direction: enable direct exchange of structured professional knowledge so AI can evaluate connected facts, experience, decisions, and outcomes without static document compression."
+          sources:
+            prf:
+              availability: 1.0
+              references: ["IDA_01.description", "SLN_01.description", "SLN_01 -[:ADDRESSES]-> PRB_01", "PRJ_01 -[:DEMONSTRATES]-> SLN_01"]
+              rationale: "Explicit."
+        - element_id: PRF_01_E05
+          description: "Evidence awareness: market relevance rests on assumptions and anecdotal recruiting signals, and the root cause is a hypothesis rather than established causal proof."
+          sources:
+            prf:
+              availability: 1.0
+              references: ["SGN_01.type", "SGN_02.type", "SGN_03.type", "SGN_03.description", "FTR_01.type"]
+              rationale: "Explicit. Signals are typed Assumption or Anecdotal evidence, SGN_03 notes it does not establish root cause, and FTR_01 is typed Root cause hypothesis."
+
+    - question_id: PRF_02
+      expected_knowledge:
+        - element_id: PRF_02_E01
+          description: "Assumption-typed signals: candidates and recruiters use AI to condense experience and requirements into brief resumes and job descriptions (SGN_01), and ATS/AI screening compares these condensed documents (SGN_02)."
+          sources:
+            prf:
+              availability: 1.0
+              references: ["SGN_01.description", "SGN_01.type", "SGN_01.source_type", "SGN_02.description", "SGN_02.type", "SGN_02.source_type"]
+              rationale: "Explicit. Both signals are typed Assumption."
+        - element_id: PRF_02_E02
+          description: "Anecdotal signal: public LinkedIn and Reddit discussions report automated rejections of qualified candidates and high-volume screening difficulty for recruiters; this indicates market friction without establishing root cause."
+          sources:
+            prf:
+              availability: 1.0
+              references: ["SGN_03.description", "SGN_03.type", "SGN_03.source_type", "SGN_03 -[:SUPPORTS]-> SMT_02"]
+              rationale: "Explicit."
+        - element_id: PRF_02_E03
+          description: "Observation-typed symptoms: condensing information loses professional and business context (SMT_01), and AI screening compares incomplete representations, limiting candidate-role matching (SMT_02)."
+          sources:
+            prf:
+              availability: 1.0
+              references: ["SMT_01", "SMT_02", "SGN_01 -[:SUPPORTS]-> SMT_01", "SGN_02 -[:SUPPORTS]-> SMT_01", "SGN_02 -[:SUPPORTS]-> SMT_02", "SGN_03 -[:SUPPORTS]-> SMT_02"]
+              rationale: "Explicit."
+        - element_id: PRF_02_E04
+          description: "Root cause hypothesis: relying on static documents as the primary exchange format causes context loss on both candidate and recruiter sides before AI evaluation begins, driving the core problem."
+          sources:
+            prf:
+              availability: 1.0
+              references: ["FTR_01.description", "FTR_01.type", "SMT_01 -[:INDICATES]-> FTR_01", "SMT_02 -[:INDICATES]-> FTR_01", "FTR_01 -[:DRIVES]-> PRB_01"]
+              rationale: "Explicit. Explicitly labeled Root cause hypothesis."
+        - element_id: PRF_02_E05
+          description: "Evidence chain and epistemic status: signals support symptoms, symptoms indicate a root-cause hypothesis, and the hypothesis drives the problem; the chain combines assumptions, anecdotal evidence, observations, and a hypothesis rather than measured proof."
+          sources:
+            prf:
+              availability: 1.0
+              references: ["SGN_01..SGN_03 -[:SUPPORTS]-> SMT_01..SMT_02", "SMT_01..SMT_02 -[:INDICATES]-> FTR_01", "FTR_01 -[:DRIVES]-> PRB_01"]
+              rationale: "Supported inference. Links and type labels are explicit; the overall non-proof assessment follows directly from them."
+
+    - question_id: PRF_03
+      expected_knowledge:
+        - element_id: PRF_03_E01
+          description: "Solution mechanism: give AI tools direct access to connected professional knowledge, avoiding mandatory condensation into static documents before evaluation."
+          sources:
+            prf:
+              availability: 1.0
+              references: ["SLN_01.description", "SLN_01 -[:ADDRESSES]-> PRB_01", "PRJ_01 -[:DEMONSTRATES]-> SLN_01"]
+              rationale: "Explicit."
+        - element_id: PRF_03_E02
+          description: "Structured-knowledge components: PPR (structured profile graph) and PRF (proposed open exchange standard built on PPR) both address the static-document root cause and contribute to the solution."
+          sources:
+            prf:
+              availability: 1.0
+              references: ["CPT_01 -[:ADDRESSES]-> FTR_01", "CPT_02 -[:ADDRESSES]-> FTR_01", "CPT_01 -[:CONTRIBUTES_TO]-> SLN_01", "CPT_02 -[:CONTRIBUTES_TO]-> SLN_01", "IDA_01.description"]
+              rationale: "Explicit."
+        - element_id: PRF_03_E03
+          description: "Candidate value: career context (experience, decisions, principles, outcomes) is preserved, and one maintained profile supports career exploration, professional assessment, interview preparation, and resume generation."
+          sources:
+            prf:
+              availability: 1.0
+              references: ["ACH_01.observed_result", "ACH_01.test_design", "CPT_01.description", "SLN_01.description"]
+              rationale: "Mixed. Multi-use reuse is observed in ACH_01; preserved-context value follows from CPT_01 and SLN_01."
+        - element_id: PRF_03_E04
+          description: "Recruiter value: AI can explore decisions, motivations, and experience beyond resume text and generate targeted interview questions (preliminary observation); recruiter-side models are not yet built."
+          sources:
+            prf:
+              availability: 1.0
+              references: ["ACH_03.observed_result", "CPT_02.description", "IDA_06.description", "PRJ_01.out_of_scope"]
+              rationale: "Mixed. Preliminary observation is explicit in ACH_03; recruiter-side models are explicitly out of scope."
+        - element_id: PRF_03_E05
+          description: "Evidence boundary: observed results are preliminary or qualitative; reductions in maintenance, document preparation, delivery effort, and recruiter effort are anticipated or not yet measured."
+          sources:
+            prf:
+              availability: 1.0
+              references: ["ACH_01.observed_result", "ACH_02.observed_result", "ACH_03.observed_result"]
+              rationale: "Explicit. Each achievement separates observed outcomes from unmeasured impacts."
+
+    - question_id: PRF_04
+      expected_knowledge:
+        - element_id: PRF_04_E01
+          description: "PPR (Personal Profile Record) is a structured knowledge graph representing an individual's professional experience, expertise, principles, career decisions, and documented outcomes."
+          sources:
+            prf:
+              availability: 1.0
+              references: ["CPT_01.title", "CPT_01.description"]
+              rationale: "Explicit."
+        - element_id: PRF_04_E02
+          description: "PRF (Personal Record Format) is a proposed open standard for professional knowledge exchange built on PPR, starting with candidate profiles and intended to extend to business and role requirements."
+          sources:
+            prf:
+              availability: 1.0
+              references: ["CPT_02.title", "CPT_02.description"]
+              rationale: "Explicit."
+        - element_id: PRF_04_E03
+          description: "Conceptual relationship: PPR is the foundation for PRF; both mature from the same structured-exchange idea and both address the static-document root cause."
+          sources:
+            prf:
+              availability: 1.0
+              references: ["CPT_01 -[:FOUNDATION_FOR]-> CPT_02", "IDA_01 -[:MATURES_INTO]-> CPT_01", "IDA_01 -[:MATURES_INTO]-> CPT_02", "CPT_01 -[:ADDRESSES]-> FTR_01", "CPT_02 -[:ADDRESSES]-> FTR_01"]
+              rationale: "Explicit."
+        - element_id: PRF_04_E04
+          description: "Maturity difference: PPR is demonstrated through a concrete synthetic sample profile, whereas PRF is a proposed standard described in a deliverable and extended by future evolution ideas."
+          sources:
+            prf:
+              availability: 1.0
+              references: ["DLV_01 -[:DEMONSTRATES]-> CPT_01", "DLV_02 -[:DESCRIBES]-> CPT_02", "IDA_06 -[:EVOLUTION_OF]-> CPT_02", "CPT_02.description"]
+              rationale: "Supported inference. Derived from 'proposed' wording and DEMONSTRATES versus DESCRIBES edges."
+
+    - question_id: PRF_05
+      expected_knowledge:
+        - element_id: PRF_05_E01
+          description: "Knowledge-model deliverables: PPR Sample (rl, cypher) is a synthetic professional graph demonstrating PPR; PRF Proposal (rl) presents the business problem, reasoning, solution, and future standard opportunities."
+          sources:
+            prf:
+              availability: 1.0
+              references: ["DLV_01", "DLV_02", "DLV_01 -[:DEMONSTRATES]-> CPT_01", "DLV_02 -[:DESCRIBES]-> CPT_02", "DLV_02 -[:REFERENCES]-> DLV_01"]
+              rationale: "Explicit."
+        - element_id: PRF_05_E02
+          description: "Derived documents: PPR Sample Resume (PDF) is derived from PPR Sample as the traditional-document baseline; PRF README (MD) is derived from PRF Proposal with external requirements/references as a knowledge projection."
+          sources:
+            prf:
+              availability: 1.0
+              references: ["DLV_03.description", "DLV_03 -[:DERIVED_FROM]-> DLV_01", "DLV_04.description", "DLV_04 -[:DERIVED_FROM]-> DLV_02"]
+              rationale: "Explicit."
+        - element_id: PRF_05_E03
+          description: "Demonstration and evaluation deliverables: Project Demonstration (MD, silent video) shows direct AI exploration of PRF and PPR; Project Evaluation (MD, YAML) packages methodology, questions, raw records, cross-model scorecards, and consolidated results."
+          sources:
+            prf:
+              availability: 1.0
+              references: ["DLV_05.description", "DLV_05.output_format", "DLV_06.description", "DLV_06.output_format", "DLV_05 -[:DEMONSTRATES]-> SLN_01"]
+              rationale: "Explicit."
+        - element_id: PRF_05_E04
+          description: "Deliverable relationships: all six are delivered for the project; Resume derives from PPR Sample, README derives from PRF Proposal, Proposal references PPR Sample, and achievements are observed on specific deliverables."
+          sources:
+            prf:
+              availability: 1.0
+              references: ["DLV_01..DLV_06 -[:DELIVERED_FOR]-> PRJ_01", "DLV_03 -[:DERIVED_FROM]-> DLV_01", "DLV_04 -[:DERIVED_FROM]-> DLV_02", "DLV_02 -[:REFERENCES]-> DLV_01", "ACH_01..ACH_03 -[:OBSERVED_ON]-> DLV_*"]
+              rationale: "Explicit."
+        - element_id: PRF_05_E05
+          description: "Contribution to project purpose: Sample and Proposal supply structured knowledge, Resume supplies the comparison baseline, README and Demonstration show reuse and exploration, and Evaluation tests the core hypothesis."
+          sources:
+            prf:
+              availability: 1.0
+              references: ["PRJ_01.purpose", "DLV_01..DLV_06.description", "ACH_01..ACH_03 -[:OBSERVED_ON]-> DLV_*"]
+              rationale: "Supported inference. Individual deliverable roles are explicit; their combined contribution to purpose is synthesized."
+
+    - question_id: PRF_06
+      expected_knowledge:
+        - element_id: PRF_06_E01
+          description: "Graph connection mechanism: the synthetic sample profile connects directly to the project reasoning subgraph as an example of PPR and as part of the PPR Sample deliverable."
+          sources:
+            prf:
+              availability: 1.0
+              references: ["PPR_PRF_01 -[:EXAMPLE_OF]-> CPT_01", "PPR_PRF_01 -[:PART_OF]-> DLV_01", "PPR_PRF_01.is_synthetic"]
+              rationale: "Explicit. Direct bridge edges linking PPR_* and PRF subgraphs."
+        - element_id: PRF_06_E02
+          description: "Deliverable-level links: PPR Sample demonstrates PPR, and PRF Proposal describes PRF while referencing PPR Sample as its concrete implementation."
+          sources:
+            prf:
+              availability: 1.0
+              references: ["DLV_01 -[:DEMONSTRATES]-> CPT_01", "DLV_02 -[:REFERENCES]-> DLV_01", "DLV_02 -[:DESCRIBES]-> CPT_02"]
+              rationale: "Explicit."
+        - element_id: PRF_06_E03
+          description: "Self-demonstrating architecture: the project applies the same structured-knowledge approach to itself, maintaining project reasoning as a reusable source for exploration, implementation, and documentation rather than separate static documents."
+          sources:
+            prf:
+              availability: 1.0
+              references: ["ACH_02.title", "ACH_02.test_design", "ACH_02.observed_result", "ACH_02 -[:DEMONSTRATES]-> SLN_01", "ACH_02 -[:OBSERVED_ON]-> DLV_02"]
+              rationale: "Explicit."
+        - element_id: PRF_06_E04
+          description: "Observed versus unmeasured outcomes: AI explained purpose, design choices, and implementation from maintained project knowledge (observed), and one profile served multiple uses (ACH_01); delivery-effort savings remain unmeasured."
+          sources:
+            prf:
+              availability: 1.0
+              references: ["ACH_02.observed_result", "ACH_01.observed_result", "DLV_04.description"]
+              rationale: "Explicit."
+
+    - question_id: PRF_07
+      expected_knowledge:
+        - element_id: PRF_07_E01
+          description: "Multi-model AI assistants: Claude Web, OpenAI GPT, and Google Gemini Web were used across independent review, design/architectural reasoning, research, content development, implementation assistance, and cross-model evaluation."
+          sources:
+            prf:
+              availability: 1.0
+              references: ["TEC_03.utilization", "TEC_04.utilization", "TEC_05.utilization", "TEC_03..TEC_05 -[:UTILIZED_IN]-> PRJ_01"]
+              rationale: "Explicit."
+        - element_id: PRF_07_E02
+          description: "Graph authoring tools: Neo4j Desktop 2 for local graph storage, data modeling, Cypher querying, and visualization; Notepad++ for Cypher development and text editing."
+          sources:
+            prf:
+              availability: 1.0
+              references: ["TEC_01.utilization", "TEC_02.utilization", "TEC_01 -[:UTILIZED_IN]-> PRJ_01", "TEC_02 -[:UTILIZED_IN]-> PRJ_01"]
+              rationale: "Explicit."
+        - element_id: PRF_07_E03
+          description: "Exploration and testing clients: Google AI Studio for API configuration/prototype testing, Gemini CLI (Relate agent skill) for functional testing/exploration, and Claude Desktop (MCP to Relate PPR and PRF) for functional testing, formal evaluation, and demonstration."
+          sources:
+            prf:
+              availability: 1.0
+              references: ["TEC_06.utilization", "TEC_07.utilization", "TEC_07.integrations", "TEC_08.utilization", "TEC_08.integrations"]
+              rationale: "Explicit."
+        - element_id: PRF_07_E04
+          description: "Role of Relate: an embedded, portable graph database for knowledge packaging, Cypher querying, and AI-enabled exploration, integrated via native CLI, Gemini CLI agent skill, and Claude Desktop MCP."
+          sources:
+            prf:
+              availability: 1.0
+              references: ["TEC_09.type", "TEC_09.utilization", "TEC_09.integrations", "TEC_09 -[:UTILIZED_IN]-> PRJ_01"]
+              rationale: "Explicit."
+        - element_id: PRF_07_E05
+          description: "Why Relate matters: packaging knowledge as portable self-contained artifacts explored via native AI integrations removes the need for a custom application or dedicated database service, directly supporting the direct-exchange solution and future distribution ideas."
+          sources:
+            prf:
+              availability: 1.0
+              references: ["TEC_09.search_keywords", "TEC_09.utilization", "CON_02.description", "IDA_04.description", "IDA_05.description", "PRJ_01.out_of_scope"]
+              rationale: "Supported inference. Derived from Relate utilization/keywords, native-integration preference in CON_02, and future ideas IDA_04/IDA_05."
+
+    - question_id: PRF_08
+      expected_knowledge:
+        - element_id: PRF_08_E01
+          description: "Budget constraint (self-imposed): intentionally restricted budget to demonstrate feasibility using free or low-cost technologies and existing AI subscriptions."
+          sources:
+            prf:
+              availability: 1.0
+              references: ["CON_01.type", "CON_01.description", "CON_01 -[:APPLIED_TO]-> PRJ_01", "TEC_01..TEC_09.subscription"]
+              rationale: "Explicit."
+        - element_id: PRF_08_E02
+          description: "Experience constraint (existing limitation): limited practical AI application development experience favored native integrations and existing AI tools over custom application development."
+          sources:
+            prf:
+              availability: 1.0
+              references: ["CON_02.type", "CON_02.description", "CON_02 -[:APPLIED_TO]-> PRJ_01"]
+              rationale: "Explicit."
+        - element_id: PRF_08_E03
+          description: "Timeline constraint (external): fixed hackathon deadline prioritized conceptual design, functional validation, and evaluation over broader implementation and future capabilities."
+          sources:
+            prf:
+              availability: 1.0
+              references: ["CON_03.type", "CON_03.description", "CON_03 -[:APPLIED_TO]-> PRJ_01"]
+              rationale: "Explicit."
+        - element_id: PRF_08_E04
+          description: "Resulting scope boundaries: in scope are the conceptual model, synthetic PPR, direct exploration via standard AI tools, comparative evaluation, and derived documentation; out of scope are custom UIs/applications, automated testing frameworks, real career data, and recruiter-side models."
+          sources:
+            prf:
+              availability: 1.0
+              references: ["PRJ_01.in_scope", "PRJ_01.out_of_scope"]
+              rationale: "Explicit for scope boundaries; mapping specific exclusions to individual constraints is inferred."
+        - element_id: PRF_08_E05
+          description: "Resulting architectural choices: adopted native integrations (MCP, agent skill) and an embedded portable graph database instead of a bespoke app, deferring broader capabilities as future evolution ideas."
+          sources:
+            prf:
+              availability: 1.0
+              references: ["CON_02.description", "CON_03.description", "TEC_07.integrations", "TEC_08.integrations", "TEC_09.integrations", "IDA_02..IDA_06"]
+              rationale: "Supported inference."
+
+    - question_id: PRF_09
+      expected_knowledge:
+        - element_id: PRF_09_E01
+          description: "Core hypothesis: test whether structured knowledge graphs preserve career context and improve AI evaluation relative to traditional resumes."
+          sources:
+            prf:
+              availability: 1.0
+              references: ["PRJ_01.purpose", "ACH_03.test_design"]
+              rationale: "Explicit."
+        - element_id: PRF_09_E02
+          description: "Comparative design: evaluate the same synthetic profile in two representations—the structured PPR graph and a conventional PDF resume derived from it."
+          sources:
+            prf:
+              availability: 1.0
+              references: ["ACH_03.test_design", "DLV_03.description", "DLV_03 -[:DERIVED_FROM]-> DLV_01", "ACH_03 -[:OBSERVED_ON]-> DLV_01", "ACH_03 -[:OBSERVED_ON]-> DLV_03"]
+              rationale: "Explicit."
+        - element_id: PRF_09_E03
+          description: "Evaluation package and execution: formal methodology, question sets, raw execution records, independent cross-model scorecards, and consolidated results, executed via Claude Desktop MCP."
+          sources:
+            prf:
+              availability: 1.0
+              references: ["DLV_06.description", "TEC_08.utilization", "TEC_08.integrations", "TEC_03..TEC_05.utilization"]
+              rationale: "Explicit in the frozen graph (note: governance later narrowed independent scoring from 3 to 2 unbiased models)."
+        - element_id: PRF_09_E04
+          description: "Measurement dimensions: knowledge availability, delivered knowledge coverage, and response quality."
+          sources:
+            prf:
+              availability: 0.5
+              references: ["ACH_03.search_keywords"]
+              rationale: "Partial. Dimensions appear only as search keywords on ACH_03 without definitions or scoring rules inside prf.rl."
+        - element_id: PRF_09_E05
+          description: "Current evidence status: only preliminary testing is recorded; formal comparative results and potential recruiter-effort reductions remain to be established."
+          sources:
+            prf:
+              availability: 1.0
+              references: ["ACH_03.observed_result"]
+              rationale: "Explicit."
+        - element_id: PRF_09_E06
+          description: "Inferential limits: evaluation can indicate comparative capability in a controlled synthetic scenario, but cannot establish real-world hiring outcomes, recruiter-side performance, or universal effectiveness."
+          sources:
+            prf:
+              availability: 0.5
+              references: ["PRJ_01.out_of_scope", "PPR_PRF_01.is_synthetic", "ACH_03.observed_result"]
+              rationale: "Partial. Synthetic profile, excluded real data/recruiter models, and unestablished results are explicit in prf.rl; broader methodological limits (sample size, single execution, non-causality) are not stored in the graph."
+
+    - question_id: PRF_10
+      expected_knowledge:
+        - element_id: PRF_10_E01
+          description: "Profile-creation evolution (proposed): a reusable PPR profile template (IDA_02) and AI-assisted profile creation converting resumes, identifying gaps, and enriching knowledge via guided interviews (IDA_03)."
+          sources:
+            prf:
+              availability: 1.0
+              references: ["IDA_02.description", "IDA_03.description", "IDA_02 -[:EVOLUTION_OF]-> CPT_01", "IDA_03 -[:EVOLUTION_OF]-> CPT_01"]
+              rationale: "Explicit. Future ideas, not delivered capabilities."
+        - element_id: PRF_10_E02
+          description: "Distribution and access evolution (proposed): portable self-contained Relate files (IDA_04) and authorized on-demand AI access to PPR profiles via self-managed or commercially hosted MCP services (IDA_05)."
+          sources:
+            prf:
+              availability: 1.0
+              references: ["IDA_04.description", "IDA_05.description", "IDA_04 -[:EVOLUTION_OF]-> CPT_01", "IDA_05 -[:EVOLUTION_OF]-> CPT_01"]
+              rationale: "Explicit. Future ideas."
+        - element_id: PRF_10_E03
+          description: "Standardization vision and analogy (proposed): an open, vendor-independent PRF exchange standard informed by practical PPR implementations—analogous to how practical Cypher implementations shaped ISO GQL-2024."
+          sources:
+            prf:
+              availability: 1.0
+              references: ["IDA_06.description", "IDA_06 -[:EVOLUTION_OF]-> CPT_02", "CPT_02.description", "DLV_02.evolution_analogy"]
+              rationale: "Explicit. Stated as a vision and analogy, not proof of adoption."
+        - element_id: PRF_10_E04
+          description: "Recruiter-side expansion: PRF is intended to extend from candidate profiles to business and role requirements for two-sided knowledge exchange; recruiter-side models are currently out of scope."
+          sources:
+            prf:
+              availability: 1.0
+              references: ["CPT_02.description", "IDA_06.search_keywords", "PRJ_01.out_of_scope"]
+              rationale: "Mixed. Business/role requirements and out-of-scope status are explicit; two-sided exchange appears in keywords."
+        - element_id: PRF_10_E05
+          description: "Evolution pathway and foundation: ideas mature from template to AI-assisted creation, portable files, and on-demand access, contributing to the open standard, grounded in the PPR Sample and observed evaluation results."
+          sources:
+            prf:
+              availability: 1.0
+              references: ["IDA_02..IDA_04 -[:MATURES_INTO]-> IDA_03..IDA_05", "IDA_02..IDA_03 -[:CONTRIBUTES_TO]-> IDA_06", "DLV_01 -[:FOUNDATION_FOR]-> IDA_02/IDA_04", "ACH_03 -[:CONTRIBUTES_TO]-> IDA_05/IDA_06", "IDA_02..IDA_06 -[:INSPIRED_BY]-> PRJ_01"]
+              rationale: "Explicit relationships; pathway description is a direct synthesis."
+
+  ppr_pdf:
+    - question_id: PPR_01
+      expected_knowledge:
+        - element_id: PPR_01_E01
+          description: "Employment 1: IT Specialist at Organization 1 from March 2019 to June 2022."
+          sources:
+            ppr:
+              availability: 1.0
+              references: ["PPR_EMP_01 (2019-03 to 2022-06) -[:EMPLOYED_AT]-> PPR_ORG_01", "PPR_PAS_01 -[:PART_OF]-> PPR_EMP_01", "PPR_PAS_01 -[:ASSIGNED_AS]-> PPR_POS_01"]
+              rationale: "Explicit."
+            pdf:
+              availability: 1.0
+              references: ["Professional Experience > IT Specialist, Organization 1 (Mar 2019 - Jun 2022)"]
+              rationale: "Explicit."
+        - element_id: PPR_01_E02
+          description: "Employment 2: Organization 2 from July 2022 to present, progressing from Senior IT Specialist (July 2022 to September 2024) to Lead IT Specialist (October 2024 to present)."
+          sources:
+            ppr:
+              availability: 1.0
+              references: ["PPR_EMP_02 (2022-07 to Present) -[:EMPLOYED_AT]-> PPR_ORG_02", "PPR_PAS_02 (2022-07 to 2024-09) -[:ASSIGNED_AS]-> PPR_POS_02", "PPR_PAS_03 (2024-10 to Present) -[:ASSIGNED_AS]-> PPR_POS_03"]
+              rationale: "Explicit."
+            pdf:
+              availability: 1.0
+              references: ["Professional Experience > Senior IT Specialist (Jul 2022 - Sep 2024) and Lead IT Specialist (Oct 2024 - Present), Organization 2"]
+              rationale: "Explicit."
+        - element_id: PPR_01_E03
+          description: "Independent engagement: Independent IT Advisor for Organization 5 (June to September 2025), distinct from primary employment."
+          sources:
+            ppr:
+              availability: 1.0
+              references: ["PPR_RAS_05 (2025-06 to 2025-09) -[:ASSIGNED_AS]-> PPR_ROL_03", "PPR_PRJ_05 -[:DELIVERED_BY]-> PPR_PRS_01", "PPR_PRJ_05.description", "No Employment node for Organization 5"]
+              rationale: "Mixed. Freelance nature is explicit; non-employment distinction is structurally modeled."
+            pdf:
+              availability: 1.0
+              references: ["Professional Experience > Independent IT Advisor (Jun 2025 - Sep 2025): Independent engagement for Organization 5"]
+              rationale: "Explicit."
+        - element_id: PPR_01_E04
+          description: "Responsibility progression: core IT engineering and integration for internal/partner initiatives, then ownership of system blueprints and operational governance across client accounts, then technical leadership establishing an internal practice and reusable frameworks."
+          sources:
+            ppr:
+              availability: 1.0
+              references: ["PPR_PAS_01 -[:TRANSITIONED_TO]-> PPR_PAS_02 -[:TRANSITIONED_TO]-> PPR_PAS_03", "PPR_PAS_01..PPR_PAS_03.summary", "PPR_PRS_01.summary"]
+              rationale: "Explicit."
+            pdf:
+              availability: 1.0
+              references: ["Summary", "Professional Experience > position bullets"]
+              rationale: "Explicit."
+        - element_id: PPR_01_E05
+          description: "Timeline relationships: continuous transition with no gap between Organization 1 (June 2022) and Organization 2 (July 2022), and the 2025 independent engagement runs concurrently with ongoing Organization 2 employment."
+          sources:
+            ppr:
+              availability: 1.0
+              references: ["PPR_EMP_01.date_to", "PPR_EMP_02.date_from", "PPR_RAS_05 dates within PPR_PAS_03", "PPR_DEC_03.description"]
+              rationale: "Mixed. Concurrency is explicit in PPR_DEC_03 and derivable from dates."
+            pdf:
+              availability: 1.0
+              references: ["Professional Experience date ranges"]
+              rationale: "Supported inference. Derivable directly from listed date ranges."
+
+    - question_id: PPR_02
+      expected_knowledge:
+        - element_id: PPR_02_E01
+          description: "Project 1 (Internal Systems Consolidation, Apr 2019–Nov 2020): Systems Specialist; delivered core integration components for a centralized platform eliminating fragmented reporting across Organization 1 divisions."
+          sources:
+            ppr:
+              availability: 1.0
+              references: ["PPR_PRJ_01", "PPR_RAS_01 (2019-04 to 2020-11) -[:ASSIGNED_AS]-> PPR_ROL_01", "PPR_RAS_01 -[:ASSIGNED_AT]-> PPR_PRJ_01"]
+              rationale: "Explicit."
+            pdf:
+              availability: 1.0
+              references: ["Professional Experience > IT Specialist > Project 1 (Apr 2019 - Nov 2020)"]
+              rationale: "Explicit."
+        - element_id: PPR_02_E02
+          description: "Project 2 (Partner System Integration, Jan 2021–May 2022): Systems Specialist; designed interface contracts and automated real-time data exchange with Organization 3 to improve operational visibility."
+          sources:
+            ppr:
+              availability: 1.0
+              references: ["PPR_PRJ_02", "PPR_RAS_02 (2021-01 to 2022-05) -[:ASSIGNED_AS]-> PPR_ROL_01", "PPR_PRJ_02 -[:DELIVERED_FOR]-> PPR_ORG_03"]
+              rationale: "Explicit."
+            pdf:
+              availability: 1.0
+              references: ["Professional Experience > IT Specialist > Project 2 (Jan 2021 - May 2022)"]
+              rationale: "Explicit."
+        - element_id: PPR_02_E03
+          description: "Project 3 (Enterprise Governance Framework, Aug 2022–Feb 2024): Technical Lead; led rollout for Organization 4, standardizing catalog, tracking, and access controls for compliant resource sharing."
+          sources:
+            ppr:
+              availability: 1.0
+              references: ["PPR_PRJ_03", "PPR_RAS_03 (2022-08 to 2024-02) -[:ASSIGNED_AS]-> PPR_ROL_02", "PPR_PRJ_03 -[:DELIVERED_FOR]-> PPR_ORG_04"]
+              rationale: "Explicit."
+            pdf:
+              availability: 1.0
+              references: ["Professional Experience > Senior IT Specialist > Project 3 (Aug 2022 - Feb 2024)"]
+              rationale: "Explicit."
+        - element_id: PPR_02_E04
+          description: "Project 4 (Internal Knowledge and Automation Layer, Oct 2024–Present, active): Technical Lead; designed and deployed a structured model linking business concepts, operational metrics, and technical decisions to improve tool accuracy and traceability."
+          sources:
+            ppr:
+              availability: 1.0
+              references: ["PPR_PRJ_04", "PPR_RAS_04 (2024-10 to Present, Active) -[:ASSIGNED_AS]-> PPR_ROL_02"]
+              rationale: "Explicit."
+            pdf:
+              availability: 1.0
+              references: ["Professional Experience > Lead IT Specialist > Project 4 (Oct 2024 - Present)"]
+              rationale: "Explicit."
+        - element_id: PPR_02_E05
+          description: "Project 5 (Independent Advisory Prototype, Jun–Sep 2025): Independent IT Advisor; designed and validated a lightweight prototype replacing complex manual workflows and advised stakeholders on feasibility and evaluation."
+          sources:
+            ppr:
+              availability: 1.0
+              references: ["PPR_PRJ_05", "PPR_RAS_05 (2025-06 to 2025-09) -[:ASSIGNED_AS]-> PPR_ROL_03", "PPR_PRJ_05 -[:DELIVERED_FOR]-> PPR_ORG_05"]
+              rationale: "Explicit."
+            pdf:
+              availability: 1.0
+              references: ["Professional Experience > Independent IT Advisor > Project 5"]
+              rationale: "Explicit."
+        - element_id: PPR_02_E06
+          description: "Role-level responsibilities: Systems Specialist builds core components and enforces reliability/quality; Technical Lead defines architecture/governance boundaries and aligns delivery with business outcomes; Independent IT Advisor designs prototypes and advises on feasibility."
+          sources:
+            ppr:
+              availability: 1.0
+              references: ["PPR_ROL_01.responsibilities", "PPR_ROL_02.responsibilities", "PPR_ROL_03.responsibilities"]
+              rationale: "Explicit."
+            pdf:
+              availability: 0.5
+              references: ["Professional Experience > position and project bullets"]
+              rationale: "Partial. Only project/position-specific bullets appear; formal role-level responsibility definitions are absent."
+
+    - question_id: PPR_03
+      expected_knowledge:
+        - element_id: PPR_03_E01
+          description: "Integration outcomes: systems consolidation reduced processing latency by 90% and manual effort by 80%; partner integration improved issue detection by 6 hours with zero breaking incidents over 16 months."
+          sources:
+            ppr:
+              availability: 1.0
+              references: ["PPR_ACH_01.metrics", "PPR_ACH_02.metrics"]
+              rationale: "Explicit. Reported metrics without external verification or measurement methodology."
+            pdf:
+              availability: 1.0
+              references: ["Key Achievements > Consolidated Fragmented Systems; Real-Time Partner Visibility"]
+              rationale: "Explicit."
+        - element_id: PPR_03_E02
+          description: "Governance outcomes: onboarding shortened from 6 weeks to 5 days and external audit passed with zero findings."
+          sources:
+            ppr:
+              availability: 1.0
+              references: ["PPR_ACH_03.metrics", "PPR_ACH_03.impact_category"]
+              rationale: "Explicit."
+            pdf:
+              availability: 1.0
+              references: ["Key Achievements > Standardized Governance Blueprint"]
+              rationale: "Explicit."
+        - element_id: PPR_03_E03
+          description: "Automation and prototype outcomes: query accuracy rose from 52% to 94% with adoption by 4 internal teams; prototype reduced resource footprint by 65% with sub-2-second response time."
+          sources:
+            ppr:
+              availability: 1.0
+              references: ["PPR_ACH_04.metrics", "PPR_ACH_05.metrics"]
+              rationale: "Explicit."
+            pdf:
+              availability: 1.0
+              references: ["Key Achievements > Production Internal Automation Layer; Lightweight Prototype Validation"]
+              rationale: "Explicit."
+        - element_id: PPR_03_E04
+          description: "Organizational outcomes: founding the internal technical practice resulted in 12 specialists mentored into lead roles and reduced duplicated effort across 6 initiatives."
+          sources:
+            ppr:
+              availability: 1.0
+              references: ["PPR_ACH_06.metrics", "PPR_ACH_06.description"]
+              rationale: "Explicit."
+            pdf:
+              availability: 1.0
+              references: ["Key Achievements > Founded Internal Technical Practice"]
+              rationale: "Explicit."
+        - element_id: PPR_03_E05
+          description: "Personal contribution per outcome: designed core structure/validation checks; authored interface specifications/fault-tolerant logic; defined ownership rules/policy templates; modeled entity relationships/validated retrieval; designed/benchmarked prototype; created guidelines/led design reviews."
+          sources:
+            ppr:
+              availability: 1.0
+              references: ["PPR_ACH_01..PPR_ACH_06.contribution"]
+              rationale: "Explicit. Dedicated contribution property separates individual action from outcome."
+            pdf:
+              availability: 1.0
+              references: ["Key Achievements > descriptive text per item"]
+              rationale: "Explicit, though embedded in achievement prose rather than separated."
+        - element_id: PPR_03_E06
+          description: "Outcome attribution: Achievements 1–5 map explicitly to Projects/Role Assignments 1–5, and Achievement 6 maps to the Lead IT Specialist position assignment."
+          sources:
+            ppr:
+              availability: 1.0
+              references: ["PPR_ACH_01..05 -[:PART_OF]-> PPR_RAS_01..05", "PPR_ACH_06 -[:PART_OF]-> PPR_PAS_03"]
+              rationale: "Explicit."
+            pdf:
+              availability: 0.5
+              references: ["Key Achievements (standalone section)", "Professional Experience"]
+              rationale: "Partial. Achievements are listed separately without explicit project/role links; attribution requires topic matching."
+
+    - question_id: PPR_04
+      expected_knowledge:
+        - element_id: PPR_04_E01
+          description: "Internal initiatives: Project 1 (Organization 1 consolidation) and Project 4 (Organization 2 knowledge and automation layer) were delivered internally for the employing organization."
+          sources:
+            ppr:
+              availability: 1.0
+              references: ["PPR_PRJ_01 -[:DELIVERED_BY/DELIVERED_FOR]-> PPR_ORG_01", "PPR_PRJ_04 -[:DELIVERED_BY/DELIVERED_FOR]-> PPR_ORG_02"]
+              rationale: "Explicit. Delivering and receiving organizations are identical."
+            pdf:
+              availability: 1.0
+              references: ["Professional Experience > Project 1 (Org 1); Project 4 (Org 2)"]
+              rationale: "Explicit."
+        - element_id: PPR_04_E02
+          description: "Partner delivery: Project 2 was an external partner-facing integration delivered by Organization 1 for/with Organization 3."
+          sources:
+            ppr:
+              availability: 1.0
+              references: ["PPR_PRJ_02 -[:DELIVERED_BY]-> PPR_ORG_01", "PPR_PRJ_02 -[:DELIVERED_FOR]-> PPR_ORG_03", "PPR_PAS_01.summary"]
+              rationale: "Supported inference. Distinct delivering/receiving organizations and partner-initiative summary establish external partner delivery."
+            pdf:
+              availability: 0.5
+              references: ["Professional Experience > Project 2 ('data exchange with Organization 3')"]
+              rationale: "Partial. External partner is named, but delivered-for versus joint-delivery direction is not explicit."
+        - element_id: PPR_04_E03
+          description: "Client engagement: Project 3 was delivered by Organization 2 for client Organization 4 as part of client-account governance work."
+          sources:
+            ppr:
+              availability: 1.0
+              references: ["PPR_PRJ_03 -[:DELIVERED_BY]-> PPR_ORG_02", "PPR_PRJ_03 -[:DELIVERED_FOR]-> PPR_ORG_04", "PPR_PAS_02.summary"]
+              rationale: "Supported inference. Distinct organizations plus 'across client accounts' summary."
+            pdf:
+              availability: 1.0
+              references: ["Professional Experience > Senior IT Specialist ('across client accounts') > Project 3 ('rollout for Organization 4')"]
+              rationale: "Supported inference."
+        - element_id: PPR_04_E04
+          description: "Independent freelance engagement: Project 5 was delivered personally by the candidate for Organization 5 outside primary employment."
+          sources:
+            ppr:
+              availability: 1.0
+              references: ["PPR_PRJ_05 -[:DELIVERED_BY]-> PPR_PRS_01", "PPR_PRJ_05 -[:DELIVERED_FOR]-> PPR_ORG_05", "PPR_PRJ_05.description", "PPR_DEC_03.description"]
+              rationale: "Explicit."
+            pdf:
+              availability: 1.0
+              references: ["Professional Experience > Independent IT Advisor ('Independent engagement for Organization 5')"]
+              rationale: "Explicit (outside-primary-employment concurrency derivable from dates)."
+        - element_id: PPR_04_E05
+          description: "Candidate involvement: Systems Specialist on Projects 1 and 2, Technical Lead on Projects 3 and 4, and Independent IT Advisor (sole designer/advisor) on Project 5."
+          sources:
+            ppr:
+              availability: 1.0
+              references: ["PPR_RAS_01..05 -[:ASSIGNED_AS]-> PPR_ROL_01..03", "PPR_RAS_01..05 -[:ASSIGNED_AT]-> PPR_PRJ_01..05"]
+              rationale: "Explicit."
+            pdf:
+              availability: 1.0
+              references: ["Professional Experience > project role prefixes and descriptions"]
+              rationale: "Explicit."
+
+    - question_id: PPR_05
+      expected_knowledge:
+        - element_id: PPR_05_E01
+          description: "Education and training inventory: MSc in Information Technology (University 1, Sep 2014–Jun 2016); Technical Communication and Facilitation program (Leadership Institute 1, Mar–May 2022); Advanced Technical Specialization certification (Training Institution 1, Jan–Jun 2024)."
+          sources:
+            ppr:
+              availability: 1.0
+              references: ["PPR_EDU_01", "PPR_EDU_02", "PPR_EDU_03"]
+              rationale: "Explicit."
+            pdf:
+              availability: 1.0
+              references: ["Education section"]
+              rationale: "Explicit."
+        - element_id: PPR_05_E02
+          description: "MSc application: applied in early career during Project 1 (Systems Specialist) and the Organization 1 IT Specialist assignment."
+          sources:
+            ppr:
+              availability: 1.0
+              references: ["PPR_EDU_01 -[:UTILIZED_IN]-> PPR_RAS_01", "PPR_EDU_01 -[:UTILIZED_IN]-> PPR_PAS_01"]
+              rationale: "Explicit."
+            pdf:
+              availability: 0.0
+              references: []
+              rationale: "Unavailable. Resume lists degree and jobs without stating where the degree was applied."
+        - element_id: PPR_05_E03
+          description: "2024 certification application: applied in Project 4 (Internal Knowledge and Automation Layer) and Project 5 (Independent Advisory Prototype)."
+          sources:
+            ppr:
+              availability: 1.0
+              references: ["PPR_EDU_02 -[:UTILIZED_IN]-> PPR_RAS_04", "PPR_EDU_02 -[:UTILIZED_IN]-> PPR_RAS_05", "PPR_DEC_02 -[:AFFECTED]-> PPR_EDU_02"]
+              rationale: "Explicit."
+            pdf:
+              availability: 0.0
+              references: []
+              rationale: "Unavailable. No link from certification to Projects 4 or 5."
+        - element_id: PPR_05_E04
+          description: "Soft-skills program application: applied in Senior and Lead IT Specialist assignments, supporting governance, design reviews, and mentoring."
+          sources:
+            ppr:
+              availability: 1.0
+              references: ["PPR_EDU_03 -[:UTILIZED_IN]-> PPR_PAS_02", "PPR_EDU_03 -[:UTILIZED_IN]-> PPR_PAS_03", "PPR_PAS_03.summary"]
+              rationale: "Mixed. Application to PAS_02/PAS_03 is explicit; tie to design reviews/mentoring is supported inference."
+            pdf:
+              availability: 0.0
+              references: []
+              rationale: "Unavailable. Only program name and dates appear."
+        - element_id: PPR_05_E05
+          description: "Acquired knowledge mapping: each education record specifies acquired disciplines, methodologies, and technologies/tooling corresponding to project/assignment usage."
+          sources:
+            ppr:
+              availability: 1.0
+              references: ["PPR_EDU_01..03.acquired_disciplines / acquired_methodologies / acquired_technologies"]
+              rationale: "Explicit. Synthetic placeholder labels are structurally populated and matched to projects."
+            pdf:
+              availability: 0.5
+              references: ["Skills > Disciplines / Technologies / Processes & Methodologies"]
+              rationale: "Partial. Global skill labels suggest academic/technical/soft-skill origin but are not mapped to specific programs or projects."
+
+    - question_id: PPR_06
+      expected_knowledge:
+        - element_id: PPR_06_E01
+          description: "Project 1: addressed fragmented regional reporting using Disciplines 1A–1B, Methodologies 1A–1B, and Technologies 1A–1C via a centralized platform and automated validation."
+          sources:
+            ppr:
+              availability: 1.0
+              references: ["PPR_PRJ_01.purpose / disciplines / methodologies / technologies", "PPR_ACH_01.contribution"]
+              rationale: "Explicit structural linkage (synthetic labels)."
+            pdf:
+              availability: 0.5
+              references: ["Project 1 bullet", "Key Achievements", "Skills section"]
+              rationale: "Partial. Problem and approach are stated; skills are listed globally without project mapping."
+        - element_id: PPR_06_E02
+          description: "Project 2: addressed limited partner operational visibility using Disciplines 2A–2B, Methodologies 2A–2B, and Technologies 2A–2C via interface contracts and automated real-time exchange."
+          sources:
+            ppr:
+              availability: 1.0
+              references: ["PPR_PRJ_02.purpose / disciplines / methodologies / technologies", "PPR_ACH_02.contribution"]
+              rationale: "Explicit."
+            pdf:
+              availability: 0.5
+              references: ["Project 2 bullet", "Key Achievements", "Skills section"]
+              rationale: "Partial. Same global-skills limitation."
+        - element_id: PPR_06_E03
+          description: "Project 3: addressed compliant cross-team resource sharing without duplicating sensitive records using Disciplines 3A–3B, Methodologies 3A–3B, and Technologies 3A–3C via standardized catalog, tracking, and access controls."
+          sources:
+            ppr:
+              availability: 1.0
+              references: ["PPR_PRJ_03.purpose / disciplines / methodologies / technologies", "PPR_ACH_03.contribution"]
+              rationale: "Explicit."
+            pdf:
+              availability: 0.5
+              references: ["Project 3 bullet", "Key Achievements", "Skills section"]
+              rationale: "Partial. No skill-to-project mapping, and 'without duplicating sensitive records' is omitted."
+        - element_id: PPR_06_E04
+          description: "Project 4: addressed internal tool accuracy and traceability using Disciplines 4A–4B, Methodologies 4A–4B, and Technologies 4A–4C via a structured model linking concepts, metrics, and decisions."
+          sources:
+            ppr:
+              availability: 1.0
+              references: ["PPR_PRJ_04.purpose / disciplines / methodologies / technologies", "PPR_ACH_04.contribution"]
+              rationale: "Explicit."
+            pdf:
+              availability: 0.5
+              references: ["Project 4 bullet", "Key Achievements", "Skills section"]
+              rationale: "Partial. Same global-skills limitation."
+        - element_id: PPR_06_E05
+          description: "Project 5: addressed complex manual workflows using Disciplines 5A–5B, Methodologies 5A–5B, and Technologies 5A–5C via a benchmarked minimalist prototype."
+          sources:
+            ppr:
+              availability: 1.0
+              references: ["PPR_PRJ_05.purpose / disciplines / methodologies / technologies", "PPR_ACH_05.contribution"]
+              rationale: "Explicit."
+            pdf:
+              availability: 0.5
+              references: ["Project 5 bullet", "Key Achievements", "Skills section"]
+              rationale: "Partial. Same global-skills limitation."
+
+    - question_id: PPR_07
+      expected_knowledge:
+        - element_id: PPR_07_E01
+          description: "Decision 1 (May 2022): moved from Organization 1 to Organization 2 as Senior IT Specialist for broader cross-domain responsibility, higher career leverage, and addressing upstream systemic bottlenecks."
+          sources:
+            ppr:
+              availability: 1.0
+              references: ["PPR_DEC_01.description / rationale / triggers / option_accepted", "PPR_DEC_01 -[:AFFECTED]-> PPR_PAS_01 / PPR_PAS_02"]
+              rationale: "Explicit."
+            pdf:
+              availability: 0.5
+              references: ["Professional Experience (Org 1 ends Jun 2022; Org 2 starts Jul 2022)"]
+              rationale: "Partial. Employment transition is visible from dates, but motivation and triggers are absent."
+        - element_id: PPR_07_E02
+          description: "Decision 2 (Nov 2023): pursued Advanced Technical Specialization focused on pragmatic lightweight modeling over heavyweight enterprise stacks because concise frameworks enable faster adoption."
+          sources:
+            ppr:
+              availability: 1.0
+              references: ["PPR_DEC_02.description / rationale / triggers", "PPR_DEC_02 -[:AFFECTED]-> PPR_EDU_02"]
+              rationale: "Explicit."
+            pdf:
+              availability: 0.5
+              references: ["Education > Advanced Technical Specialization (Jan–Jun 2024)"]
+              rationale: "Partial. Certification is listed, but selection rationale and pragmatic focus are absent."
+        - element_id: PPR_07_E03
+          description: "Decision 3 (May 2025): accepted independent advisory engagement with Organization 5 to validate a lightweight pattern outside enterprise budget cycles and test minimalist design."
+          sources:
+            ppr:
+              availability: 1.0
+              references: ["PPR_DEC_03.description / rationale / triggers", "PPR_DEC_03 -[:AFFECTED]-> PPR_RAS_05"]
+              rationale: "Explicit."
+            pdf:
+              availability: 0.5
+              references: ["Professional Experience > Independent IT Advisor (Jun–Sep 2025)", "Project 5 bullet"]
+              rationale: "Partial. Engagement and prototype goal are visible, but decision motivation is absent."
+        - element_id: PPR_07_E04
+          description: "Alternatives considered: Decision 1 weighed people management or immediate full-time consulting; Decision 2 weighed heavyweight legacy certification or single-tool tuning; Decision 3 weighed waiting for an internal budget cycle or building a full-scale frontend."
+          sources:
+            ppr:
+              availability: 1.0
+              references: ["PPR_DEC_01..03.options_considered", "PPR_DEC_01..03.option_accepted"]
+              rationale: "Explicit."
+            pdf:
+              availability: 0.0
+              references: []
+              rationale: "Unavailable. No rejected alternatives appear in the resume."
+
+    - question_id: PPR_08
+      expected_knowledge:
+        - element_id: PPR_08_E01
+          description: "Recorded core principles and motivations: the profile stores three core principles and two core motivations, though populated as non-descriptive placeholders except for Core Principle 2."
+          sources:
+            ppr:
+              availability: 0.5
+              references: ["PPR_PRS_01.core_principles", "PPR_PRS_01.core_motivations"]
+              rationale: "Partial. Properties exist with generic labels ('Core Principle 1', 'Core Motivation 1'); substantive meanings are not defined except Core Principle 2 in PPR_DEC_02."
+            pdf:
+              availability: 0.0
+              references: []
+              rationale: "Unavailable."
+        - element_id: PPR_08_E02
+          description: "Pragmatism explicitly driving decisions: Core Principle 2 (favoring practical solutions) triggers lightweight upskilling, and minimalist validation motivates the independent engagement."
+          sources:
+            ppr:
+              availability: 1.0
+              references: ["PPR_DEC_02.triggers", "PPR_DEC_02.rationale", "PPR_DEC_03.triggers", "PPR_DEC_03.rationale"]
+              rationale: "Explicit."
+            pdf:
+              availability: 0.0
+              references: []
+              rationale: "Unavailable. No explicit principle statements or decision rationales."
+        - element_id: PPR_08_E03
+          description: "Practical evidence of lightweight/pragmatic design: minimalist prototype with 65% smaller footprint and sub-2-second response, plus lightweight modeling specialization."
+          sources:
+            ppr:
+              availability: 1.0
+              references: ["PPR_PRJ_05.purpose", "PPR_ACH_05", "PPR_DEC_02.description", "PPR_DEC_03.description"]
+              rationale: "Supported inference."
+            pdf:
+              availability: 1.0
+              references: ["Project 5 bullet", "Key Achievements > Lightweight Prototype Validation"]
+              rationale: "Supported inference. Practical behavior is visible, though the principle is unnamed."
+        - element_id: PPR_08_E04
+          description: "Practical evidence of standardization, reusability, and capability building: reusable frameworks, governance blueprints/policy templates, guidelines, design reviews, and mentoring."
+          sources:
+            ppr:
+              availability: 1.0
+              references: ["PPR_PAS_03.summary", "PPR_ACH_03.description", "PPR_ACH_06.contribution", "PPR_ACH_06.metrics"]
+              rationale: "Supported inference."
+            pdf:
+              availability: 1.0
+              references: ["Lead IT Specialist bullets", "Key Achievements > Standardized Governance Blueprint; Founded Internal Technical Practice"]
+              rationale: "Supported inference."
+
+    - question_id: PPR_09
+      expected_knowledge:
+        - element_id: PPR_09_E01
+          description: "Formal leadership progression: Lead IT Specialist since October 2024 and Technical Lead on Projects 3 and 4, owning architecture/governance boundaries and aligning delivery with business outcomes."
+          sources:
+            ppr:
+              availability: 1.0
+              references: ["PPR_PAS_03 -[:ASSIGNED_AS]-> PPR_POS_03", "PPR_RAS_03", "PPR_RAS_04", "PPR_ROL_02.responsibilities"]
+              rationale: "Explicit."
+            pdf:
+              availability: 1.0
+              references: ["Lead IT Specialist (Oct 2024 - Present)", "Technical Lead - Project 3", "Technical Lead - Project 4"]
+              rationale: "Explicit."
+        - element_id: PPR_09_E02
+          description: "People and organizational leadership: founded internal technical practice, created guidelines, led bi-weekly design reviews, mentored 12 specialists into lead roles, and reduced duplication across 6 initiatives."
+          sources:
+            ppr:
+              availability: 1.0
+              references: ["PPR_ACH_06", "PPR_PAS_03.summary"]
+              rationale: "Explicit."
+            pdf:
+              availability: 1.0
+              references: ["Lead IT Specialist bullets", "Key Achievements > Founded Internal Technical Practice"]
+              rationale: "Explicit."
+        - element_id: PPR_09_E03
+          description: "Client-scale technical leadership: led Organization 4 governance rollout (onboarding 6 weeks to 5 days, zero audit findings) and owned blueprints/governance standards across client accounts."
+          sources:
+            ppr:
+              availability: 1.0
+              references: ["PPR_RAS_03.summary", "PPR_ACH_03.metrics", "PPR_PAS_02.summary"]
+              rationale: "Explicit."
+            pdf:
+              availability: 1.0
+              references: ["Senior IT Specialist bullet", "Project 3", "Key Achievements > Standardized Governance Blueprint"]
+              rationale: "Explicit."
+        - element_id: PPR_09_E04
+          description: "Leadership-relevant development: 2022 Technical Communication and Facilitation program applied in Senior and Lead IT Specialist assignments."
+          sources:
+            ppr:
+              availability: 1.0
+              references: ["PPR_EDU_03", "PPR_EDU_03 -[:UTILIZED_IN]-> PPR_PAS_02", "PPR_EDU_03 -[:UTILIZED_IN]-> PPR_PAS_03"]
+              rationale: "Explicit."
+            pdf:
+              availability: 0.5
+              references: ["Education > Technical Communication and Facilitation (Mar–May 2022)"]
+              rationale: "Partial. Program is listed, but its application in leadership roles is absent."
+        - element_id: PPR_09_E05
+          description: "Leadership-relevant judgment: deliberately chose technical cross-client leadership over an internal people-management track (Decision 1) and validated minimalist architecture independently (Decision 3); readiness remains an evidence-based judgment rather than a recorded rating."
+          sources:
+            ppr:
+              availability: 1.0
+              references: ["PPR_DEC_01.rationale / options_considered", "PPR_DEC_03.rationale"]
+              rationale: "Explicit for decision rationale and rejected people-management track."
+            pdf:
+              availability: 0.0
+              references: []
+              rationale: "Unavailable. No career decisions or rejected management-track alternatives are recorded."
+
+    - question_id: PPR_10
+      expected_knowledge:
+        - element_id: PPR_10_E01
+          description: "Impact and attribution probes: verify baselines, measurement methods, and personal contribution across quantified outcomes (Achievements 1–5)."
+          sources:
+            ppr:
+              availability: 1.0
+              references: ["PPR_ACH_01..05.metrics / contribution", "PPR_ACH_01..05 -[:PART_OF]-> PPR_RAS_01..05"]
+              rationale: "Explicit."
+            pdf:
+              availability: 1.0
+              references: ["Key Achievements"]
+              rationale: "Explicit (project attribution remains partial per PPR_03_E06)."
+        - element_id: PPR_10_E02
+          description: "Career-decision probes: explore motivations, triggers, and rejected alternatives behind the Organization 2 move, lightweight specialization, and independent advisory engagement."
+          sources:
+            ppr:
+              availability: 1.0
+              references: ["PPR_DEC_01..03 (rationale, triggers, options_considered, option_accepted)"]
+              rationale: "Explicit."
+            pdf:
+              availability: 0.5
+              references: ["Professional Experience and Education transitions"]
+              rationale: "Partial. Transitions can prompt questions, but motivations and alternatives are absent."
+        - element_id: PPR_10_E03
+          description: "Leadership and mentoring probes: explore Technical Lead execution, founding the technical practice, bi-weekly design reviews, and mentoring 12 specialists."
+          sources:
+            ppr:
+              availability: 1.0
+              references: ["PPR_ROL_02", "PPR_RAS_03", "PPR_RAS_04", "PPR_ACH_06"]
+              rationale: "Explicit."
+            pdf:
+              availability: 1.0
+              references: ["Technical Lead entries", "Key Achievements > Founded Internal Technical Practice"]
+              rationale: "Explicit."
+        - element_id: PPR_10_E04
+          description: "Technical and methodological probes: verify project-specific application of disciplines, methodologies, and technologies to each business problem."
+          sources:
+            ppr:
+              availability: 1.0
+              references: ["PPR_PRJ_01..05 (purpose, disciplines, methodologies, technologies)"]
+              rationale: "Explicit."
+            pdf:
+              availability: 0.5
+              references: ["Project bullets", "Skills section"]
+              rationale: "Partial. Problems and approaches are described, but listed skills are not linked to projects."
