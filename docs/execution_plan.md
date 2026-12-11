@@ -1,15 +1,17 @@
 # Reasoning of PRF — Updated Execution Plan
 
-**Version:** 6  
-**Checkpoint:** December 10, 2026
+**Version:** 8  
+**Checkpoint:** December 11, 2026
 
-All 30 formal responses are captured, independent scoring by Claude and GPT is complete, and consolidated evaluation results and methodology documentation are finalized. Core repository artifacts—including Cypher sources, Relate databases, project backlog, development rules, setup instructions, PPR conceptual model, evaluation index, and root README—are locked. The visual evaluation dashboard (Step 4.8) was removed due to time constraints. Remaining priorities are demonstration scenarios, demo video production, final verification, publication, and hackathon submission.
+All 30 formal responses are captured, independent scoring by Claude and GPT is complete, and consolidated evaluation results and methodology documentation are finalized. Core repository artifacts—including Cypher sources, Relate databases, project backlog, development rules, setup instructions, PPR conceptual model, evaluation index, and root README—are locked. The demonstration scenario and silent video are finalized; the video is published on YouTube, anonymous access was verified by the author, and the demo README was reviewed by GPT and Gemini and committed. The root README is approved with the published video link. Repository preparation is nearly complete, with this execution plan remaining to be committed. Remaining priorities are final verification of official submission requirements, public repository publication, public accessibility and reproducibility validation, and hackathon submission.
 
 | Indicator | Status |
 | :--- | :--- |
 | Formal executions | 30/30 completed |
 | Package validation | 6/6 passed |
 | Evaluator scorecards | 2/2 completed |
+| Execution plan progress | 37/41 top-level steps completed (90.2%) |
+| Demonstration video | [Published on YouTube (1:28)](https://www.youtube.com/watch?v=1Vh3T827lus); anonymous access verified by author |
 
 ## 1. Knowledge Model and Deliverables
 
@@ -68,7 +70,7 @@ Two independent reference files are stored. The consolidated `00_evaluation_refe
 | 4.7 | Consolidate evaluation scorecards | Yes |
 | 4.9 | Finalize and document evaluation metrics | Yes |
 
-Formal scoring was limited to DADA Claude and DADA GPT in isolated sessions, with equal weight and preserved disagreement thresholds. Gemini contributed to reference preparation, informal review, and score consolidation but was excluded from independent scoring. Steps 4.6 (Gemini scoring) and 4.8 (visual evaluation dashboard) were removed due to evaluator independence rules and time constraints; remaining step identifiers are retained.
+Formal scoring was limited to DADA Claude and DADA GPT in isolated sessions, with equal weight and preserved disagreement thresholds. Gemini contributed to reference preparation, informal review, and score consolidation but was excluded from independent scoring. Steps 4.6 (Gemini scoring) and 4.8 (visual evaluation dashboard) were removed due to evaluator independence rules and time constraints, respectively. The consolidated Markdown results replace the planned dashboard. Remaining step identifiers are retained.
 
 ## 5. Repository and Final Artifacts
 
@@ -87,17 +89,19 @@ Formal scoring was limited to DADA Claude and DADA GPT in isolated sessions, wit
 | 6.1 | Finalize Project Delivery Backlog | Yes |
 | 6.2 | Generate final README from PRF knowledge | Yes |
 | 6.3 | Prepare PPR conceptual model documentation | Yes |
-| 6.4 | Prepare demonstration scenario | No |
+| 6.4 | Prepare demonstration scenario | Yes |
 | 6.6 | Prepare setup and integration instructions | Yes |
-| 6.7 | Produce and publish demonstration video | No |
+| 6.7 | Produce and publish demonstration video | Yes |
 
-Note: Root `README.md` (`Step 6.2`) is finalized pending insertion of the published demo video URL from `Step 6.7`.
+Note: The root `README.md` (`Step 6.2`) is approved with the published demo video URL. The demonstration scenario, final video and `demo/README.md` are aligned. Step 6.7 is complete; the author verified anonymous video access and demo links. Step 6.5 was intentionally removed; existing step identifiers are retained.
 
 ## 7. Publication and Submission
 
 | Step | Activity | Completed |
 | :--- | :--- | :--- |
-| 7.1 | Verify official hackathon submission requirements | Yes |
+| 7.1 | Verify official hackathon submission requirements | No |
 | 7.2 | Publish final repository and artifacts | No |
 | 7.3 | Validate public accessibility and reproducibility | No |
 | 7.4 | Submit project to hackathon | No |
+
+Step 7.1 was reopened in the approved v7 plan for final verification. Steps 7.2–7.4 remain open until public publication, public accessibility and reproducibility, and successful submission are confirmed. Progress counts top-level steps only; substeps and intentionally removed steps are excluded.
