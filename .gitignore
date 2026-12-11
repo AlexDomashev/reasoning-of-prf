@@ -1,0 +1,19 @@
+# Relate temporary and authentication files
+*.rl.auth-token
+*.rl.lock
+*.rl-wal
+*.rl-shm
+
+# Credentials
+.env
+.env.*
+claude_desktop_config.json
+
+# Temporary files
+*.tmp
+*.bak
+*.log
+
+# Windows system files
+Thumbs.db
+Desktop.ini
