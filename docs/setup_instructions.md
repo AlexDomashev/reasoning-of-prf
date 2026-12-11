@@ -131,7 +131,7 @@ Clone or download this repository and identify the absolute paths to `prf.rl` an
 
 Open Claude Desktop and navigate to:
 
-Settings → Developer → Edit Config
+Settings → Desktop app → Extensions → Manage → Edit config
 
 Add the following MCP server definitions to `claude_desktop_config.json`:
 
