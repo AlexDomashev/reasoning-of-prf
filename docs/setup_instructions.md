@@ -118,7 +118,7 @@ Explore the knowledge product using natural language through Claude Desktop and 
 ### 1. Install Required Tools
 
 - [Relate](https://relatedb.ai/docs/get-started/install/)
-- [Claude Desktop](https://claude.ai/download)
+- [Claude Desktop](https://claude.com/download)
 
 The integration was validated using Relate v1.5.0 and Claude Desktop with Sonnet 5.5 - Medium.
 Claude Desktop uses the user's own Anthropic account (Free Plan supported). No separate API key or paid subscription is required for the demonstrated integration.
